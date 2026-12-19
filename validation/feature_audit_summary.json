@@ -55,5 +55,20 @@
     "lateral_scan_amplitude",
     "forward_scan_amplitude",
     "scanpath_entropy"
-  ]
+  ],
+  "extended_precision_check": {
+    "dictionary_counts_retain_original_coverage": true,
+    "archived_table_finite_pairs": 131422,
+    "archived_table_pairs_outside_tolerance": 6625,
+    "forearm_rerun_finite_pairs": 43890,
+    "forearm_rerun_pairs_outside_tolerance": 1569,
+    "forearm_runs_reextracted": 418,
+    "forearm_runs_excluded_one_sample": 1,
+    "rtol": 2e-07,
+    "atol": 2e-09,
+    "median_absolute_difference_among_flagged_pairs": 1.7602877412229554e-08,
+    "maximum_absolute_difference": 5.0044282999231915e-08,
+    "flagged_pairs_matching_after_rounding_comparison_to_seven_decimal_places_within_1e_minus_12": 6335,
+    "interpretation": "Consistent with numerical export precision. The precise export step and effect on fitted models were not assessed."
+  }
 }
