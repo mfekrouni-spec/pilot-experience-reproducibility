@@ -20,7 +20,6 @@ The source recordings are available through [CogPilot v1.0.0 on PhysioNet](https
 
 The manuscript's original validation split was based on runs. Runs from the same participant could appear in training and testing. The associated performance estimates do not establish generalization to unseen pilots.
 
-For 397 of the 445 features, all available comparable archived values agreed; 48 features had at least one discrepancy. This comparison does not establish independent reconstruction of the workbook from raw recordings.
 
 ## Analysis with authorized inputs
 
