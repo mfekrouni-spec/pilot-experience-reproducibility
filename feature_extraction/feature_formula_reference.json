@@ -1,0 +1,702 @@
+{
+  "time": {
+    "MeanNN": [
+      "mean(R)",
+      "ms"
+    ],
+    "SDNN": [
+      "sample SD(R), divisor n-1",
+      "ms"
+    ],
+    "SDANN1": [
+      "sample SD of mean R in consecutive 1-minute intervals",
+      "ms"
+    ],
+    "SDNNI1": [
+      "mean of within-interval sample SD(R) in 1-minute intervals",
+      "ms"
+    ],
+    "SDANN2": [
+      "sample SD of mean R in consecutive 2-minute intervals",
+      "ms"
+    ],
+    "SDNNI2": [
+      "mean of within-interval sample SD(R) in 2-minute intervals",
+      "ms"
+    ],
+    "RMSSD": [
+      "sqrt(mean((R[i+1]-R[i])^2))",
+      "ms"
+    ],
+    "SDSD": [
+      "sample SD(R[i+1]-R[i])",
+      "ms"
+    ],
+    "CVNN": [
+      "SDNN / MeanNN",
+      "ratio"
+    ],
+    "CVSD": [
+      "RMSSD / MeanNN",
+      "ratio"
+    ],
+    "MedianNN": [
+      "median(R)",
+      "ms"
+    ],
+    "MadNN": [
+      "1.4826 * median(abs(R-median(R))) in the referenced NeuroKit2 implementation",
+      "ms"
+    ],
+    "MCVNN": [
+      "MadNN / MedianNN",
+      "ratio"
+    ],
+    "IQRNN": [
+      "Q75(R)-Q25(R)",
+      "ms"
+    ],
+    "Prc20NN": [
+      "20th percentile of R",
+      "ms"
+    ],
+    "Prc80NN": [
+      "80th percentile of R",
+      "ms"
+    ],
+    "pNN50": [
+      "100 * count(abs(diff(R))>50 ms)/(len(diff(R))+1) in the reference implementation",
+      "%"
+    ],
+    "pNN20": [
+      "100 * count(abs(diff(R))>20 ms)/(len(diff(R))+1) in the reference implementation",
+      "%"
+    ],
+    "MinNN": [
+      "min(R)",
+      "ms"
+    ],
+    "MaxNN": [
+      "max(R)",
+      "ms"
+    ],
+    "HTI": [
+      "number of intervals / maximum count in NN histogram; reference bin width 1000/128 ms",
+      "ratio"
+    ],
+    "TINN": [
+      "base width of the least-squares triangular fit to the NN histogram; reference bins 1000/128 ms",
+      "ms"
+    ]
+  },
+  "freq": {
+    "VLF": [
+      "integral of the RR-series PSD from 0.0033 to <0.04 Hz",
+      "PSD-derived; normalization is version-dependent"
+    ],
+    "LF": [
+      "integral of the RR-series PSD from 0.04 to <0.15 Hz",
+      "PSD-derived; normalization is version-dependent"
+    ],
+    "HF": [
+      "integral of the RR-series PSD from 0.15 to <0.4 Hz",
+      "PSD-derived; normalization is version-dependent"
+    ],
+    "VHF": [
+      "integral of the RR-series PSD from 0.4 to <0.5 Hz",
+      "PSD-derived; normalization is version-dependent"
+    ],
+    "LFHF": [
+      "LF/HF",
+      "ratio"
+    ],
+    "LFn": [
+      "LF / sum(ULF,VLF,LF,HF,VHF), ignoring missing bands in the reference implementation",
+      "ratio"
+    ],
+    "HFn": [
+      "HF / sum(ULF,VLF,LF,HF,VHF), ignoring missing bands in the reference implementation",
+      "ratio"
+    ],
+    "LnHF": [
+      "natural logarithm of HF",
+      "log of PSD-derived magnitude"
+    ]
+  },
+  "nonlinear": {
+    "SD1": [
+      "sample SD((R[i]-R[i+1])/sqrt(2))",
+      "ms"
+    ],
+    "SD2": [
+      "sample SD((R[i]+R[i+1])/sqrt(2))",
+      "ms"
+    ],
+    "SD1SD2": [
+      "SD1/SD2",
+      "ratio"
+    ],
+    "S": [
+      "pi * SD1 * SD2 (Poincare ellipse area)",
+      "ms^2"
+    ],
+    "CSI": [
+      "SD2/SD1",
+      "ratio"
+    ],
+    "CVI": [
+      "log10((4*SD1)*(4*SD2)) using millisecond values",
+      "log index"
+    ],
+    "CSI_Modified": [
+      "(4*SD2)^2/(4*SD1)",
+      "ms"
+    ],
+    "PIP": [
+      "number of zero crossings in diff(R) divided by N; reference library returns a fraction despite the name",
+      "ratio"
+    ],
+    "IALS": [
+      "1/mean(lengths of contiguous positive and negative runs of diff(R))",
+      "per interval"
+    ],
+    "PSS": [
+      "sum of lengths <3 in the same-sign runs of diff(R), divided by total run length",
+      "ratio"
+    ],
+    "PAS": [
+      "fraction of contiguous runs of inflection indices with length at least 4, per referenced NeuroKit2 code; historical version unknown",
+      "ratio"
+    ],
+    "GI": [
+      "100 * sum(dI for D)/sum(dI), where D denotes R[i+1]>R[i]",
+      "%"
+    ],
+    "SI": [
+      "100 * sum(theta for D)/sum(theta)",
+      "%"
+    ],
+    "AI": [
+      "100 * sum(sector area for D)/sum(sector area)",
+      "%"
+    ],
+    "PI": [
+      "100 * count(A)/(count(D)+count(A))",
+      "%"
+    ],
+    "C1d": [
+      "SD1d^2/(SD1d^2+SD1a^2)",
+      "ratio"
+    ],
+    "C1a": [
+      "SD1a^2/(SD1d^2+SD1a^2)",
+      "ratio"
+    ],
+    "SD1d": [
+      "sqrt(sum(dI^2 for D)/(M-1)); M is number of adjacent pairs",
+      "ms"
+    ],
+    "SD1a": [
+      "sqrt(sum(dI^2 for A)/(M-1))",
+      "ms"
+    ],
+    "C2d": [
+      "SD2d^2/(SD2d^2+SD2a^2)",
+      "ratio"
+    ],
+    "C2a": [
+      "SD2a^2/(SD2d^2+SD2a^2)",
+      "ratio"
+    ],
+    "SD2d": [
+      "sqrt((sum(dC^2 for D)+0.5*sum(dC^2 for E))/(M-1))",
+      "ms"
+    ],
+    "SD2a": [
+      "sqrt((sum(dC^2 for A)+0.5*sum(dC^2 for E))/(M-1))",
+      "ms"
+    ],
+    "Cd": [
+      "SDNNd^2/(SDNNd^2+SDNNa^2)",
+      "ratio"
+    ],
+    "Ca": [
+      "SDNNa^2/(SDNNd^2+SDNNa^2)",
+      "ratio"
+    ],
+    "SDNNd": [
+      "sqrt((SD1d^2+SD2d^2)/2)",
+      "ms"
+    ],
+    "SDNNa": [
+      "sqrt((SD1a^2+SD2a^2)/2)",
+      "ms"
+    ],
+    "DFA_alpha1": [
+      "slope of log F2(s) against log s for short beat windows; reference scales 4 to 11",
+      "dimensionless"
+    ],
+    "DFA_alpha2": [
+      "slope of log F2(s) against log s for longer windows; reference range 12 to floor((N+1)/10)",
+      "dimensionless"
+    ],
+    "ApEn": [
+      "phi_m(r)-phi_(m+1)(r); phi is mean log fraction of matching embedded RR templates, including self-matches",
+      "dimensionless"
+    ],
+    "SampEn": [
+      "-ln(A/B), with A and B the match fractions for lengths m+1 and m, excluding self-matches",
+      "dimensionless"
+    ],
+    "ShanEn": [
+      "-sum_j p_j*log2(p_j) over symbol counts of the intervals in the referenced library",
+      "bits"
+    ],
+    "FuzzyEn": [
+      "-ln(A_fuzzy/B_fuzzy) using continuous template similarity instead of binary matches",
+      "dimensionless"
+    ],
+    "MSEn": [
+      "area-type normalized summary of sample entropy across coarse-graining scales",
+      "dimensionless"
+    ],
+    "CMSEn": [
+      "normalized across-scale summary of sample entropy combined across offset coarse-grained series",
+      "dimensionless"
+    ],
+    "RCMSEn": [
+      "normalized across-scale summary using match probabilities pooled across coarse-graining offsets before taking their logarithmic ratio",
+      "dimensionless"
+    ],
+    "CD": [
+      "estimated slope of log correlation sum C(r) against log radius r for embedded intervals on the library-selected range",
+      "dimensionless"
+    ],
+    "HFD": [
+      "negative slope of log(Higuchi mean curve length) versus log spacing k (equivalently slope versus log(1/k))",
+      "dimensionless"
+    ],
+    "KFD": [
+      "log10(L/a)/[log10(L/a)+log10(d/L)] with total path length L, mean step a and library max-distance d",
+      "dimensionless"
+    ],
+    "LZC": [
+      "count of parsed new subsequences in a binarized interval series, normalized by sequence length and alphabet as in NeuroKit2",
+      "dimensionless"
+    ]
+  },
+  "mf": {
+    "Width": "max(H)-min(H), horizontal width of the singularity spectrum",
+    "Peak": "H at maximum D(H)",
+    "Mean": "(max(H)+min(H))/2",
+    "Max": "D(H) evaluated at the largest H",
+    "Delta": "difference between the D(H) values at the extreme H endpoints; sign convention follows the library",
+    "Asymmetry": "position of the spectrum peak relative to its extrema, normalized by width; library convention",
+    "Fluctuation": "h-fluctuation index from squared second differences/derivatives of the generalized Hurst-exponent curve h(q), as defined by the library",
+    "Increment": "cumulative sum of squared adjacent increments of h(q), as defined by the library"
+  },
+  "eda": {
+    "scr_number_of_peaks": [
+      "number of SCR peak indices returned by NeuroKit2",
+      "count"
+    ],
+    "scr_mean_amplitude": [
+      "arithmetic mean of the SCR_Amplitude array (event height above onset in the phasic signal)",
+      "input resistance-domain units (kOhm)"
+    ],
+    "scr_mean_rise_time": [
+      "arithmetic mean of SCR_RiseTime (onset-to-peak duration; legacy array mean does not explicitly drop NaN)",
+      "s"
+    ],
+    "scr_mean_recovery_time": [
+      "arithmetic mean of SCR_Recovery indices, not the separately returned SCR_RecoveryTime",
+      "sample index; not s"
+    ]
+  },
+  "ppg": {
+    "ppg_heart_rate_mean": [
+      "mean of the NeuroKit2 PPG_Rate series, interpolated from peak intervals",
+      "beats/min"
+    ],
+    "ppg_hrv_rmssd": [
+      "sqrt(mean(diff(I)^2)), I = pulse-to-pulse intervals in ms (NeuroKit2 hrv_time)",
+      "ms"
+    ],
+    "ppg_amplitude_mean": [
+      "arithmetic mean of the PPG_Clean time series",
+      "mV"
+    ],
+    "ppg_amplitude_std": [
+      "sample SD of PPG_Clean (pandas ddof=1)",
+      "mV"
+    ],
+    "ppg_peak_count": [
+      "length of the PPG_Peaks sample-index array",
+      "count"
+    ],
+    "ppg_peak_amplitude_mean": [
+      "max(PPG_Clean) across the run; not the mean amplitude at detected peaks",
+      "mV"
+    ],
+    "ppg_peak_interval_mean": [
+      "mean of consecutive differences between PPG_Peaks indices",
+      "samples; no division by rate"
+    ]
+  },
+  "emg": {
+    "mean_amplitude": [
+      "mean(x)",
+      "mV"
+    ],
+    "rms": [
+      "sqrt(mean(x^2))",
+      "mV"
+    ],
+    "std_deviation": [
+      "population SD(x), divisor n",
+      "mV"
+    ],
+    "median_amplitude": [
+      "median(x)",
+      "mV"
+    ],
+    "mad": [
+      "median(abs(x-median(x))), unscaled",
+      "mV"
+    ],
+    "waveform_length": [
+      "sum(abs(diff(x)))",
+      "mV"
+    ],
+    "zero_crossings": [
+      "count(x[i]*x[i+1]<0)",
+      "count"
+    ],
+    "slope_sign_changes": [
+      "count(diff(sign(diff(x)))!=0)",
+      "count"
+    ],
+    "total_power": [
+      "Simpson integral of P(f) over frequency, using legacy scipy.integrate.simps",
+      "mV^2"
+    ],
+    "mean_frequency": [
+      "sum(f*P)/sum(P)",
+      "Hz"
+    ],
+    "median_frequency": [
+      "first f at which cumulative P reaches 0.50*sum(P)",
+      "Hz"
+    ],
+    "spectral_entropy": [
+      "-sum((P/sum(P)+eps)*log2(P/sum(P)+eps)), eps=machine epsilon",
+      "bits"
+    ],
+    "spectral_edge_frequency": [
+      "first f at which cumulative P reaches 0.95*sum(P)",
+      "Hz"
+    ]
+  },
+  "accel": {
+    "mean": [
+      "mean(x)",
+      "m/s^2"
+    ],
+    "median": [
+      "median(x)",
+      "m/s^2"
+    ],
+    "std": [
+      "population SD(x), divisor n",
+      "m/s^2"
+    ],
+    "max": [
+      "max(x)",
+      "m/s^2"
+    ],
+    "min": [
+      "min(x)",
+      "m/s^2"
+    ],
+    "range": [
+      "max(x)-min(x)",
+      "m/s^2"
+    ],
+    "skewness": [
+      "third central moment divided by variance^(3/2); SciPy biased default",
+      "dimensionless"
+    ],
+    "kurtosis": [
+      "fourth central moment divided by variance^2, minus 3; SciPy biased Fisher default",
+      "dimensionless"
+    ],
+    "rms": [
+      "sqrt(mean(x^2))",
+      "m/s^2"
+    ],
+    "sma": [
+      "sum(abs(x))/n, single axis or magnitude as named",
+      "m/s^2"
+    ],
+    "spectral_entropy": [
+      "-sum(p*ln(p)), p=normalized squared positive-side FFT magnitudes",
+      "nats"
+    ],
+    "spectral_flux": [
+      "sum(diff(p)^2) across neighboring frequency bins, not temporal frames",
+      "dimensionless"
+    ],
+    "spectral_centroid": [
+      "sum(f*p)",
+      "Hz"
+    ],
+    "spectral_rolloff": [
+      "first f with cumulative p >=0.85",
+      "Hz"
+    ],
+    "low_freq_energy": [
+      "sum(p) for 0.1<=f<=3.5 Hz",
+      "fraction"
+    ],
+    "mid_freq_energy": [
+      "sum(p) for 3.5<f<=7.5 Hz",
+      "fraction"
+    ],
+    "high_freq_energy": [
+      "sum(p) for f>7.5 Hz",
+      "fraction"
+    ]
+  },
+  "resp": {
+    "respiration_rate": [
+      "60*count(peaks)/(n/fs)",
+      "breaths/min"
+    ],
+    "respiration_rate_variability": [
+      "60 * population SD(diff(peak_indices)/fs); legacy factor is multiplication, not BPM variation",
+      "60-scaled seconds"
+    ],
+    "average_peak_interval": [
+      "mean(diff(peak_indices)/fs)",
+      "s"
+    ],
+    "rms_respiration": [
+      "sqrt(mean(x^2))",
+      "V"
+    ],
+    "total_power": [
+      "sum of Welch PSD ordinates, without multiplying by frequency-bin width",
+      "V^2/Hz (sum of PSD bins)"
+    ],
+    "total_wavelet_energy": [
+      "sum of squared coefficients across approximation and all db4 level-4 detail arrays",
+      "V^2 (coefficient sum)"
+    ],
+    "signal_entropy": [
+      "-sum(p*log2(p+eps)); normalized 256-bin histogram heights of x",
+      "bits"
+    ],
+    "spectral_entropy": [
+      "-sum(p*log2(p+eps)); p=P/sum(P), Welch PSD",
+      "bits"
+    ],
+    "spectral_centroid": [
+      "sum(f*P)/sum(P)",
+      "Hz"
+    ],
+    "peak_frequency": [
+      "f at argmax(P)",
+      "Hz"
+    ],
+    "inhalation_duration": [
+      "mean of inter-peak intervals, not peak-to-trough inhalation duration",
+      "s"
+    ],
+    "exhalation_duration": [
+      "mean of inter-trough intervals, not trough-to-peak exhalation duration",
+      "s"
+    ],
+    "average_tidal_volume": [
+      "mean of x[peaks]-x[first equally many trough indices], paired by array order; a voltage proxy, not calibrated volume",
+      "V"
+    ],
+    "minute_ventilation": [
+      "average_tidal_volume proxy * respiration_rate; not calibrated ventilation",
+      "V*breaths/min"
+    ],
+    "duty_cycle": [
+      "legacy inter-peak mean divided by sum of inter-peak and inter-trough means",
+      "ratio"
+    ],
+    "peak_amplitude": [
+      "maximum x at detected peak indices, or zero with no peak",
+      "V"
+    ],
+    "rmssd": [
+      "sqrt(mean(diff(peak_indices)^2)); RMS of peak spacings, not successive differences of spacings",
+      "samples"
+    ],
+    "iqr_bbi": [
+      "Q75(diff(peak_indices)/fs)-Q25(diff(peak_indices)/fs)",
+      "s"
+    ],
+    "resp_skewness": [
+      "population standardized third central moment of x; SciPy default skew",
+      "dimensionless"
+    ],
+    "resp_kurtosis": [
+      "population standardized fourth central moment minus 3; SciPy Fisher default",
+      "dimensionless"
+    ]
+  },
+  "head": {
+    "ang_vel_mean": [
+      "mean(abs(D(yaw)))",
+      "deg/s"
+    ],
+    "ang_vel_std": [
+      "population SD(D(yaw))",
+      "deg/s"
+    ],
+    "ang_vel_max": [
+      "max(abs(D(yaw)))",
+      "deg/s"
+    ],
+    "ang_acc_mean": [
+      "mean(abs(D(D(yaw))))",
+      "deg/s^2"
+    ],
+    "ang_acc_std": [
+      "population SD(D(D(yaw)))",
+      "deg/s^2"
+    ],
+    "ang_jerk_mean": [
+      "mean(abs(D(D(D(yaw)))))",
+      "deg/s^3"
+    ],
+    "motion_smoothness": [
+      "1/(mean(abs(D(D(D(yaw)))))+1e-6)",
+      "s^3/deg (index)"
+    ],
+    "angular_speed_mean": [
+      "mean(sqrt(D(yaw)^2+D(pitch)^2+D(roll)^2))",
+      "deg/s"
+    ],
+    "angular_speed_std": [
+      "population SD of sqrt(D(yaw)^2+D(pitch)^2+D(roll)^2)",
+      "deg/s"
+    ],
+    "fixation_duration_total": [
+      "number of samples with combined head angular speed <5 deg/s, divided by fs; head stability proxy, not ocular fixation",
+      "s"
+    ],
+    "fixation_mean": [
+      "mean((end-start)/fs) across zipped rising/falling edges of the angular-speed<5 mask; zero if no paired edges",
+      "s"
+    ],
+    "fixation_std": [
+      "population SD((end-start)/fs) across zipped mask edges, or zero if none",
+      "s"
+    ],
+    "scan_frequency": [
+      "count(diff(sign(D(yaw)))!=0)/(n/fs)",
+      "s^-1"
+    ],
+    "scan_amplitude": [
+      "max(yaw)-min(yaw)",
+      "deg"
+    ],
+    "scan_entropy": [
+      "-sum(h*ln(h)), h=20-bin yaw histogram density +1e-12, not normalized bin probabilities",
+      "legacy density-based index"
+    ],
+    "dwell_cluster_variance": [
+      "population variance of the 20-bin yaw density histogram plus 1e-12",
+      "deg^-2 (density variance)"
+    ],
+    "yaw_skewness": [
+      "SciPy biased skewness of yaw",
+      "dimensionless"
+    ],
+    "yaw_kurtosis": [
+      "SciPy biased Fisher excess kurtosis of yaw",
+      "dimensionless"
+    ],
+    "pitch_variance": [
+      "population variance of pitch",
+      "deg^2"
+    ],
+    "roll_variance": [
+      "population variance of roll",
+      "deg^2"
+    ],
+    "head_stability_index": [
+      "1/(population variance(pitch)+population variance(roll)+1e-6)",
+      "deg^-2"
+    ],
+    "dominant_frequency": [
+      "frequency at argmax of Welch yaw PSD P",
+      "Hz"
+    ],
+    "spectral_entropy": [
+      "-sum(P*ln(P+1e-12)), using unnormalized PSD ordinates; not Shannon entropy of probabilities",
+      "legacy PSD-based index"
+    ],
+    "spectral_centroid": [
+      "sum(f*P)/sum(P)",
+      "Hz"
+    ],
+    "spectral_spread": [
+      "sqrt(sum((f-centroid)^2*P)/sum(P))",
+      "Hz"
+    ],
+    "band_power_low": [
+      "trapezoid sum of P for 0.05<=f<=0.2, with implicit dx=1 bin",
+      "deg^2/Hz (bin-domain sum)"
+    ],
+    "band_power_mid": [
+      "trapezoid sum of P for 0.2<=f<=0.5, with implicit dx=1 bin",
+      "deg^2/Hz (bin-domain sum)"
+    ],
+    "band_power_high": [
+      "trapezoid sum of P for 0.5<=f<=1, with implicit dx=1 bin",
+      "deg^2/Hz (bin-domain sum)"
+    ],
+    "trajectory_speed_mean": [
+      "mean of sqrt(D(x)^2+D(y)^2+D(z)^2)",
+      "m/s"
+    ],
+    "trajectory_speed_std": [
+      "population SD of sqrt(D(x)^2+D(y)^2+D(z)^2)",
+      "m/s"
+    ],
+    "trajectory_curvature_mean": [
+      "mean(abs(D(x)*D2(y)-D(y)*D2(x))/(D(x)^2+D(y)^2+1e-6)^1.5); x/y plane only",
+      "m^-1 (regularized)"
+    ],
+    "trajectory_tortuosity": [
+      "sum of successive 3D position distances/(start-to-end distance+1e-6)",
+      "ratio"
+    ],
+    "head_displacement_magnitude": [
+      "max over samples of the Euclidean distance from the first 3D position",
+      "m"
+    ],
+    "vertical_scan_amplitude": [
+      "max(z)-min(z), vertical coordinate z",
+      "m"
+    ],
+    "lateral_scan_amplitude": [
+      "max(y)-min(y), lateral coordinate y",
+      "m"
+    ],
+    "forward_scan_amplitude": [
+      "max(x)-min(x), forward coordinate x",
+      "m"
+    ],
+    "scanpath_entropy": [
+      "-sum(p*ln(p)); p normalized flattened 15x15 yaw-pitch histogram counts plus 1e-12",
+      "nats"
+    ]
+  }
+}

@@ -1,0 +1,379 @@
+family,method,modality,selection_frequency,mean_weight
+random_forest,joint_nsga2,ECG/HRV,1,0.23530343491417885
+random_forest,joint_nsga2,EDA,1,0.049599503926819576
+random_forest,joint_nsga2,EMG,1,0.050252227701624935
+random_forest,joint_nsga2,Eye Tracking,1,0.099115619646562611
+random_forest,joint_nsga2,Forearm Accel.,1,0.096422493295837311
+random_forest,joint_nsga2,Head Movement,1,0.025734208179678985
+random_forest,joint_nsga2,PPG,1,0.017476312512857091
+random_forest,joint_nsga2,Respiration,1,0.024942570595666541
+random_forest,joint_nsga2,Torso Accel.,1,0.40115362922677406
+random_forest,joint_random,ECG/HRV,1,0.15399090903153698
+random_forest,joint_random,EDA,1,0.053487917734954989
+random_forest,joint_random,EMG,1,0.059646767446093409
+random_forest,joint_random,Eye Tracking,1,0.13577509271862601
+random_forest,joint_random,Forearm Accel.,1,0.08857480198687602
+random_forest,joint_random,Head Movement,1,0.058962121461747508
+random_forest,joint_random,PPG,1,0.040569595152855499
+random_forest,joint_random,Respiration,1,0.051831906136962168
+random_forest,joint_random,Torso Accel.,1,0.35716088833034748
+random_forest,late_no_pca_equal,ECG/HRV,1,0.11111111111111109
+random_forest,late_no_pca_equal,EDA,1,0.11111111111111109
+random_forest,late_no_pca_equal,EMG,1,0.11111111111111109
+random_forest,late_no_pca_equal,Eye Tracking,1,0.11111111111111109
+random_forest,late_no_pca_equal,Forearm Accel.,1,0.11111111111111109
+random_forest,late_no_pca_equal,Head Movement,1,0.11111111111111109
+random_forest,late_no_pca_equal,PPG,1,0.11111111111111109
+random_forest,late_no_pca_equal,Respiration,1,0.11111111111111109
+random_forest,late_no_pca_equal,Torso Accel.,1,0.11111111111111109
+random_forest,late_pca95_equal,ECG/HRV,1,0.11111111111111109
+random_forest,late_pca95_equal,EDA,1,0.11111111111111109
+random_forest,late_pca95_equal,EMG,1,0.11111111111111109
+random_forest,late_pca95_equal,Eye Tracking,1,0.11111111111111109
+random_forest,late_pca95_equal,Forearm Accel.,1,0.11111111111111109
+random_forest,late_pca95_equal,Head Movement,1,0.11111111111111109
+random_forest,late_pca95_equal,PPG,1,0.11111111111111109
+random_forest,late_pca95_equal,Respiration,1,0.11111111111111109
+random_forest,late_pca95_equal,Torso Accel.,1,0.11111111111111109
+random_forest,pca_only,ECG/HRV,1,0.11111111111111109
+random_forest,pca_only,EDA,1,0.11111111111111109
+random_forest,pca_only,EMG,1,0.11111111111111109
+random_forest,pca_only,Eye Tracking,1,0.11111111111111109
+random_forest,pca_only,Forearm Accel.,1,0.11111111111111109
+random_forest,pca_only,Head Movement,1,0.11111111111111109
+random_forest,pca_only,PPG,1,0.11111111111111109
+random_forest,pca_only,Respiration,1,0.11111111111111109
+random_forest,pca_only,Torso Accel.,1,0.11111111111111109
+random_forest,subset_accuracy_k3,ECG/HRV,1,0.37935207644162144
+random_forest,subset_accuracy_k3,EDA,0.066666666666666666,0.014687032533379458
+random_forest,subset_accuracy_k3,EMG,0,0
+random_forest,subset_accuracy_k3,Eye Tracking,0.76000000000000001,0.23020128474833684
+random_forest,subset_accuracy_k3,Forearm Accel.,0.10666666666666667,0.031615246712560247
+random_forest,subset_accuracy_k3,Head Movement,0,0
+random_forest,subset_accuracy_k3,PPG,0,0
+random_forest,subset_accuracy_k3,Respiration,0.066666666666666666,0.02222222222222222
+random_forest,subset_accuracy_k3,Torso Accel.,1,0.32192213734187985
+random_forest,subset_accuracy_k5,ECG/HRV,1,0.33784393285514519
+random_forest,subset_accuracy_k5,EDA,0.54666666666666663,0.066056620692217363
+random_forest,subset_accuracy_k5,EMG,0.21333333333333335,0.0043265180801229765
+random_forest,subset_accuracy_k5,Eye Tracking,0.89333333333333331,0.21681137698601929
+random_forest,subset_accuracy_k5,Forearm Accel.,0.66666666666666663,0.090349309585696522
+random_forest,subset_accuracy_k5,Head Movement,0.22666666666666666,0.0089697465006974061
+random_forest,subset_accuracy_k5,PPG,0.13333333333333333,0.0011856558798190432
+random_forest,subset_accuracy_k5,Respiration,0.32000000000000001,0.02578017719153216
+random_forest,subset_accuracy_k5,Torso Accel.,1,0.24867666222874998
+random_forest,subset_accuracy_k7,ECG/HRV,1,0.32563246099061971
+random_forest,subset_accuracy_k7,EDA,0.90666666666666662,0.074823935012478138
+random_forest,subset_accuracy_k7,EMG,0.54666666666666663,0.010424471632317477
+random_forest,subset_accuracy_k7,Eye Tracking,0.97333333333333338,0.21427202459616818
+random_forest,subset_accuracy_k7,Forearm Accel.,0.82666666666666666,0.088482708524165635
+random_forest,subset_accuracy_k7,Head Movement,0.62666666666666671,0.013896591766133139
+random_forest,subset_accuracy_k7,PPG,0.35999999999999999,0.0025470140643984135
+random_forest,subset_accuracy_k7,Respiration,0.76000000000000001,0.033397127079168545
+random_forest,subset_accuracy_k7,Torso Accel.,1,0.23652366633455074
+random_forest,subset_accuracy_k9,ECG/HRV,1,0.31708941435898907
+random_forest,subset_accuracy_k9,EDA,1,0.074952435339515025
+random_forest,subset_accuracy_k9,EMG,1,0.01492182412685542
+random_forest,subset_accuracy_k9,Eye Tracking,1,0.21031963265437781
+random_forest,subset_accuracy_k9,Forearm Accel.,1,0.08880808125559532
+random_forest,subset_accuracy_k9,Head Movement,1,0.018818160542404413
+random_forest,subset_accuracy_k9,PPG,1,0.0073857123700743297
+random_forest,subset_accuracy_k9,Respiration,1,0.037612736965781123
+random_forest,subset_accuracy_k9,Torso Accel.,1,0.23009200238640748
+random_forest,subset_robust_k3,ECG/HRV,1,0.34931346518855827
+random_forest,subset_robust_k3,EDA,0,0
+random_forest,subset_robust_k3,EMG,0,0
+random_forest,subset_robust_k3,Eye Tracking,0.8666666666666667,0.28277970212248521
+random_forest,subset_robust_k3,Forearm Accel.,0.10666666666666667,0.032506131502698613
+random_forest,subset_robust_k3,Head Movement,0,0
+random_forest,subset_robust_k3,PPG,0,0
+random_forest,subset_robust_k3,Respiration,0.026666666666666668,0.0088888888888888889
+random_forest,subset_robust_k3,Torso Accel.,1,0.32651181229736898
+random_forest,subset_robust_k5,ECG/HRV,1,0.30721925455950083
+random_forest,subset_robust_k5,EDA,0.35999999999999999,0.049666932550997703
+random_forest,subset_robust_k5,EMG,0.17333333333333334,0.0081219526790814525
+random_forest,subset_robust_k5,Eye Tracking,0.93333333333333335,0.20479526134077186
+random_forest,subset_robust_k5,Forearm Accel.,0.80000000000000004,0.11890721574878789
+random_forest,subset_robust_k5,Head Movement,0.20000000000000001,0.013566707077911577
+random_forest,subset_robust_k5,PPG,0.040000000000000001,0.0001380774018924323
+random_forest,subset_robust_k5,Respiration,0.49333333333333335,0.059320572319982452
+random_forest,subset_robust_k5,Torso Accel.,1,0.23826402632107382
+random_forest,subset_robust_k7,ECG/HRV,1,0.32265915273741558
+random_forest,subset_robust_k7,EDA,0.69333333333333336,0.063848322767503185
+random_forest,subset_robust_k7,EMG,0.61333333333333329,0.012116701046295692
+random_forest,subset_robust_k7,Eye Tracking,0.95999999999999996,0.21254791848326146
+random_forest,subset_robust_k7,Forearm Accel.,0.90666666666666662,0.09399588120753688
+random_forest,subset_robust_k7,Head Movement,0.57333333333333336,0.017910434077047357
+random_forest,subset_robust_k7,PPG,0.41333333333333333,0.0019821530867726853
+random_forest,subset_robust_k7,Respiration,0.83999999999999997,0.038829380926506583
+random_forest,subset_robust_k7,Torso Accel.,1,0.23611005566766052
+random_forest,subset_robust_k9,ECG/HRV,1,0.31708941435898907
+random_forest,subset_robust_k9,EDA,1,0.074952435339515025
+random_forest,subset_robust_k9,EMG,1,0.01492182412685542
+random_forest,subset_robust_k9,Eye Tracking,1,0.21031963265437781
+random_forest,subset_robust_k9,Forearm Accel.,1,0.08880808125559532
+random_forest,subset_robust_k9,Head Movement,1,0.018818160542404413
+random_forest,subset_robust_k9,PPG,1,0.0073857123700743297
+random_forest,subset_robust_k9,Respiration,1,0.037612736965781123
+random_forest,subset_robust_k9,Torso Accel.,1,0.23009200238640748
+random_forest,weight_only,ECG/HRV,1,0.31708941435898907
+random_forest,weight_only,EDA,1,0.074952435339515025
+random_forest,weight_only,EMG,1,0.01492182412685542
+random_forest,weight_only,Eye Tracking,1,0.21031963265437781
+random_forest,weight_only,Forearm Accel.,1,0.08880808125559532
+random_forest,weight_only,Head Movement,1,0.018818160542404413
+random_forest,weight_only,PPG,1,0.0073857123700743297
+random_forest,weight_only,Respiration,1,0.037612736965781123
+random_forest,weight_only,Torso Accel.,1,0.23009200238640748
+rbf_svm,joint_nsga2,ECG/HRV,1,0.2232401468682581
+rbf_svm,joint_nsga2,EDA,1,0.034764494681898718
+rbf_svm,joint_nsga2,EMG,1,0.083805621534193672
+rbf_svm,joint_nsga2,Eye Tracking,1,0.21081264606604633
+rbf_svm,joint_nsga2,Forearm Accel.,1,0.13601391415513928
+rbf_svm,joint_nsga2,Head Movement,1,0.024133479919865121
+rbf_svm,joint_nsga2,PPG,1,0.01622331863889272
+rbf_svm,joint_nsga2,Respiration,1,0.03092107194606904
+rbf_svm,joint_nsga2,Torso Accel.,1,0.24008530618963703
+rbf_svm,joint_random,ECG/HRV,1,0.20789179504038902
+rbf_svm,joint_random,EDA,1,0.061419372912692449
+rbf_svm,joint_random,EMG,1,0.087696149499037951
+rbf_svm,joint_random,Eye Tracking,1,0.16457731690923733
+rbf_svm,joint_random,Forearm Accel.,1,0.13717620977660588
+rbf_svm,joint_random,Head Movement,1,0.043994410049866414
+rbf_svm,joint_random,PPG,1,0.031438189326859142
+rbf_svm,joint_random,Respiration,1,0.056201492903874835
+rbf_svm,joint_random,Torso Accel.,1,0.20960506358143702
+rbf_svm,late_no_pca_equal,ECG/HRV,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,EDA,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,EMG,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,Eye Tracking,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,Forearm Accel.,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,Head Movement,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,PPG,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,Respiration,1,0.11111111111111109
+rbf_svm,late_no_pca_equal,Torso Accel.,1,0.11111111111111109
+rbf_svm,late_pca95_equal,ECG/HRV,1,0.11111111111111109
+rbf_svm,late_pca95_equal,EDA,1,0.11111111111111109
+rbf_svm,late_pca95_equal,EMG,1,0.11111111111111109
+rbf_svm,late_pca95_equal,Eye Tracking,1,0.11111111111111109
+rbf_svm,late_pca95_equal,Forearm Accel.,1,0.11111111111111109
+rbf_svm,late_pca95_equal,Head Movement,1,0.11111111111111109
+rbf_svm,late_pca95_equal,PPG,1,0.11111111111111109
+rbf_svm,late_pca95_equal,Respiration,1,0.11111111111111109
+rbf_svm,late_pca95_equal,Torso Accel.,1,0.11111111111111109
+rbf_svm,pca_only,ECG/HRV,1,0.11111111111111109
+rbf_svm,pca_only,EDA,1,0.11111111111111109
+rbf_svm,pca_only,EMG,1,0.11111111111111109
+rbf_svm,pca_only,Eye Tracking,1,0.11111111111111109
+rbf_svm,pca_only,Forearm Accel.,1,0.11111111111111109
+rbf_svm,pca_only,Head Movement,1,0.11111111111111109
+rbf_svm,pca_only,PPG,1,0.11111111111111109
+rbf_svm,pca_only,Respiration,1,0.11111111111111109
+rbf_svm,pca_only,Torso Accel.,1,0.11111111111111109
+rbf_svm,subset_accuracy_k3,ECG/HRV,0.94666666666666666,0.37326285805009335
+rbf_svm,subset_accuracy_k3,EDA,0.013333333333333334,0.001853112973048947
+rbf_svm,subset_accuracy_k3,EMG,0.013333333333333334,0.00043669928030461391
+rbf_svm,subset_accuracy_k3,Eye Tracking,0.95999999999999996,0.32287882728142764
+rbf_svm,subset_accuracy_k3,Forearm Accel.,0.18666666666666668,0.054056440363611506
+rbf_svm,subset_accuracy_k3,Head Movement,0.026666666666666668,0.0011852432197184764
+rbf_svm,subset_accuracy_k3,PPG,0.013333333333333334,0.00085245561695056497
+rbf_svm,subset_accuracy_k3,Respiration,0.053333333333333337,0.017777777777777778
+rbf_svm,subset_accuracy_k3,Torso Accel.,0.78666666666666663,0.22769658543706711
+rbf_svm,subset_accuracy_k5,ECG/HRV,0.98666666666666669,0.3280881591866
+rbf_svm,subset_accuracy_k5,EDA,0.21333333333333335,0.012035270205753479
+rbf_svm,subset_accuracy_k5,EMG,0.50666666666666671,0.044272365440738766
+rbf_svm,subset_accuracy_k5,Eye Tracking,1,0.27245720881333718
+rbf_svm,subset_accuracy_k5,Forearm Accel.,0.73333333333333328,0.10491638378964976
+rbf_svm,subset_accuracy_k5,Head Movement,0.23999999999999999,0.010838355013959597
+rbf_svm,subset_accuracy_k5,PPG,0.066666666666666666,0.00086468503146553202
+rbf_svm,subset_accuracy_k5,Respiration,0.29333333333333333,0.017544800140229719
+rbf_svm,subset_accuracy_k5,Torso Accel.,0.95999999999999996,0.20898277237826599
+rbf_svm,subset_accuracy_k7,ECG/HRV,0.98666666666666669,0.31317509109591379
+rbf_svm,subset_accuracy_k7,EDA,0.58666666666666667,0.017765307231738806
+rbf_svm,subset_accuracy_k7,EMG,0.81333333333333335,0.0538484048372588
+rbf_svm,subset_accuracy_k7,Eye Tracking,1,0.26176362608677112
+rbf_svm,subset_accuracy_k7,Forearm Accel.,0.92000000000000004,0.10103583541180385
+rbf_svm,subset_accuracy_k7,Head Movement,0.65333333333333332,0.017902233117203372
+rbf_svm,subset_accuracy_k7,PPG,0.35999999999999999,0.0019543825560994852
+rbf_svm,subset_accuracy_k7,Respiration,0.68000000000000005,0.031610652912515469
+rbf_svm,subset_accuracy_k7,Torso Accel.,1,0.20094446675069533
+rbf_svm,subset_accuracy_k9,ECG/HRV,1,0.30848633123807995
+rbf_svm,subset_accuracy_k9,EDA,1,0.021876140854702218
+rbf_svm,subset_accuracy_k9,EMG,1,0.055993466925767697
+rbf_svm,subset_accuracy_k9,Eye Tracking,1,0.25273744505865758
+rbf_svm,subset_accuracy_k9,Forearm Accel.,1,0.098738291623810814
+rbf_svm,subset_accuracy_k9,Head Movement,1,0.022646116985923552
+rbf_svm,subset_accuracy_k9,PPG,1,0.0084826393532229736
+rbf_svm,subset_accuracy_k9,Respiration,1,0.036286754244847126
+rbf_svm,subset_accuracy_k9,Torso Accel.,1,0.19475281371498804
+rbf_svm,subset_robust_k3,ECG/HRV,1,0.34964049658706597
+rbf_svm,subset_robust_k3,EDA,0,0
+rbf_svm,subset_robust_k3,EMG,0,0
+rbf_svm,subset_robust_k3,Eye Tracking,1,0.33398764553341159
+rbf_svm,subset_robust_k3,Forearm Accel.,0.026666666666666668,0.010924790436370367
+rbf_svm,subset_robust_k3,Head Movement,0,0
+rbf_svm,subset_robust_k3,PPG,0,0
+rbf_svm,subset_robust_k3,Respiration,0,0
+rbf_svm,subset_robust_k3,Torso Accel.,0.97333333333333338,0.30544706744315209
+rbf_svm,subset_robust_k5,ECG/HRV,1,0.33168028754396761
+rbf_svm,subset_robust_k5,EDA,0.13333333333333333,0.0033220064547699736
+rbf_svm,subset_robust_k5,EMG,0.64000000000000001,0.067267572410015769
+rbf_svm,subset_robust_k5,Eye Tracking,1,0.27333887569868009
+rbf_svm,subset_robust_k5,Forearm Accel.,0.65333333333333332,0.080251167710078564
+rbf_svm,subset_robust_k5,Head Movement,0.16,0.0062033286408353467
+rbf_svm,subset_robust_k5,PPG,0.066666666666666666,0.00010871864813581531
+rbf_svm,subset_robust_k5,Respiration,0.34666666666666668,0.025689501559658049
+rbf_svm,subset_robust_k5,Torso Accel.,1,0.21213854133385879
+rbf_svm,subset_robust_k7,ECG/HRV,1,0.3246453967970469
+rbf_svm,subset_robust_k7,EDA,0.59999999999999998,0.013521270260118397
+rbf_svm,subset_robust_k7,EMG,0.83999999999999997,0.05481876299767148
+rbf_svm,subset_robust_k7,Eye Tracking,1,0.26510880317841684
+rbf_svm,subset_robust_k7,Forearm Accel.,0.89333333333333331,0.094111976229467265
+rbf_svm,subset_robust_k7,Head Movement,0.61333333333333329,0.020166037573313818
+rbf_svm,subset_robust_k7,PPG,0.40000000000000002,0.0037644583747973243
+rbf_svm,subset_robust_k7,Respiration,0.65333333333333332,0.024560245083569306
+rbf_svm,subset_robust_k7,Torso Accel.,1,0.19930304950559866
+rbf_svm,subset_robust_k9,ECG/HRV,1,0.30848633123807995
+rbf_svm,subset_robust_k9,EDA,1,0.021876140854702218
+rbf_svm,subset_robust_k9,EMG,1,0.055993466925767697
+rbf_svm,subset_robust_k9,Eye Tracking,1,0.25273744505865758
+rbf_svm,subset_robust_k9,Forearm Accel.,1,0.098738291623810814
+rbf_svm,subset_robust_k9,Head Movement,1,0.022646116985923552
+rbf_svm,subset_robust_k9,PPG,1,0.0084826393532229736
+rbf_svm,subset_robust_k9,Respiration,1,0.036286754244847126
+rbf_svm,subset_robust_k9,Torso Accel.,1,0.19475281371498804
+rbf_svm,weight_only,ECG/HRV,1,0.30848633123807995
+rbf_svm,weight_only,EDA,1,0.021876140854702218
+rbf_svm,weight_only,EMG,1,0.055993466925767697
+rbf_svm,weight_only,Eye Tracking,1,0.25273744505865758
+rbf_svm,weight_only,Forearm Accel.,1,0.098738291623810814
+rbf_svm,weight_only,Head Movement,1,0.022646116985923552
+rbf_svm,weight_only,PPG,1,0.0084826393532229736
+rbf_svm,weight_only,Respiration,1,0.036286754244847126
+rbf_svm,weight_only,Torso Accel.,1,0.19475281371498804
+xgboost,joint_nsga2,ECG/HRV,1,0.27296601019208472
+xgboost,joint_nsga2,EDA,1,0.069255711667133291
+xgboost,joint_nsga2,EMG,1,0.031381335270382511
+xgboost,joint_nsga2,Eye Tracking,1,0.098826160251187359
+xgboost,joint_nsga2,Forearm Accel.,1,0.040650558984615941
+xgboost,joint_nsga2,Head Movement,1,0.038501596670757948
+xgboost,joint_nsga2,PPG,1,0.018825235189439092
+xgboost,joint_nsga2,Respiration,1,0.023390057704114058
+xgboost,joint_nsga2,Torso Accel.,1,0.40620333407028508
+xgboost,joint_random,ECG/HRV,1,0.20741856321555127
+xgboost,joint_random,EDA,1,0.077419340963835667
+xgboost,joint_random,EMG,1,0.061109235077920265
+xgboost,joint_random,Eye Tracking,1,0.093187855548971368
+xgboost,joint_random,Forearm Accel.,1,0.055382592236170251
+xgboost,joint_random,Head Movement,1,0.048822921030451293
+xgboost,joint_random,PPG,1,0.035735770131350687
+xgboost,joint_random,Respiration,1,0.05531212080299959
+xgboost,joint_random,Torso Accel.,1,0.36561160099274959
+xgboost,late_no_pca_equal,ECG/HRV,1,0.11111111111111109
+xgboost,late_no_pca_equal,EDA,1,0.11111111111111109
+xgboost,late_no_pca_equal,EMG,1,0.11111111111111109
+xgboost,late_no_pca_equal,Eye Tracking,1,0.11111111111111109
+xgboost,late_no_pca_equal,Forearm Accel.,1,0.11111111111111109
+xgboost,late_no_pca_equal,Head Movement,1,0.11111111111111109
+xgboost,late_no_pca_equal,PPG,1,0.11111111111111109
+xgboost,late_no_pca_equal,Respiration,1,0.11111111111111109
+xgboost,late_no_pca_equal,Torso Accel.,1,0.11111111111111109
+xgboost,late_pca95_equal,ECG/HRV,1,0.11111111111111109
+xgboost,late_pca95_equal,EDA,1,0.11111111111111109
+xgboost,late_pca95_equal,EMG,1,0.11111111111111109
+xgboost,late_pca95_equal,Eye Tracking,1,0.11111111111111109
+xgboost,late_pca95_equal,Forearm Accel.,1,0.11111111111111109
+xgboost,late_pca95_equal,Head Movement,1,0.11111111111111109
+xgboost,late_pca95_equal,PPG,1,0.11111111111111109
+xgboost,late_pca95_equal,Respiration,1,0.11111111111111109
+xgboost,late_pca95_equal,Torso Accel.,1,0.11111111111111109
+xgboost,pca_only,ECG/HRV,1,0.11111111111111109
+xgboost,pca_only,EDA,1,0.11111111111111109
+xgboost,pca_only,EMG,1,0.11111111111111109
+xgboost,pca_only,Eye Tracking,1,0.11111111111111109
+xgboost,pca_only,Forearm Accel.,1,0.11111111111111109
+xgboost,pca_only,Head Movement,1,0.11111111111111109
+xgboost,pca_only,PPG,1,0.11111111111111109
+xgboost,pca_only,Respiration,1,0.11111111111111109
+xgboost,pca_only,Torso Accel.,1,0.11111111111111109
+xgboost,subset_accuracy_k3,ECG/HRV,1,0.38332521378496398
+xgboost,subset_accuracy_k3,EDA,0.026666666666666668,0.0064537452481056301
+xgboost,subset_accuracy_k3,EMG,0,0
+xgboost,subset_accuracy_k3,Eye Tracking,0.8666666666666667,0.26054701702914518
+xgboost,subset_accuracy_k3,Forearm Accel.,0.080000000000000002,0.011413753120766978
+xgboost,subset_accuracy_k3,Head Movement,0.026666666666666668,0.0026322122119058311
+xgboost,subset_accuracy_k3,PPG,0,0
+xgboost,subset_accuracy_k3,Respiration,0.013333333333333334,0.0034850444426110234
+xgboost,subset_accuracy_k3,Torso Accel.,0.98666666666666669,0.3321430141625013
+xgboost,subset_accuracy_k5,ECG/HRV,1,0.38998299904626754
+xgboost,subset_accuracy_k5,EDA,0.44,0.046475182700642985
+xgboost,subset_accuracy_k5,EMG,0.18666666666666668,0.0062133882418309565
+xgboost,subset_accuracy_k5,Eye Tracking,0.98666666666666669,0.19081008907383043
+xgboost,subset_accuracy_k5,Forearm Accel.,0.49333333333333335,0.04288388574504616
+xgboost,subset_accuracy_k5,Head Movement,0.42666666666666669,0.033548791780153089
+xgboost,subset_accuracy_k5,PPG,0.066666666666666666,0.0008631575463189415
+xgboost,subset_accuracy_k5,Respiration,0.42666666666666669,0.03262790851548595
+xgboost,subset_accuracy_k5,Torso Accel.,0.97333333333333338,0.256594597350424
+xgboost,subset_accuracy_k7,ECG/HRV,1,0.37397930960798309
+xgboost,subset_accuracy_k7,EDA,0.7466666666666667,0.056810623260122955
+xgboost,subset_accuracy_k7,EMG,0.52000000000000002,0.016083564300406163
+xgboost,subset_accuracy_k7,Eye Tracking,0.98666666666666669,0.17235098720019734
+xgboost,subset_accuracy_k7,Forearm Accel.,0.8666666666666667,0.048909234899013859
+xgboost,subset_accuracy_k7,Head Movement,0.7466666666666667,0.043427078467038825
+xgboost,subset_accuracy_k7,PPG,0.37333333333333335,0.001992366310294025
+xgboost,subset_accuracy_k7,Respiration,0.76000000000000001,0.04180753077768945
+xgboost,subset_accuracy_k7,Torso Accel.,1,0.24463930517725424
+xgboost,subset_accuracy_k9,ECG/HRV,1,0.36227191113519602
+xgboost,subset_accuracy_k9,EDA,1,0.060457341090688316
+xgboost,subset_accuracy_k9,EMG,1,0.022109141913356875
+xgboost,subset_accuracy_k9,Eye Tracking,1,0.16789011501073997
+xgboost,subset_accuracy_k9,Forearm Accel.,1,0.050684921343483888
+xgboost,subset_accuracy_k9,Head Movement,1,0.048266172082402893
+xgboost,subset_accuracy_k9,PPG,1,0.0048429994156547916
+xgboost,subset_accuracy_k9,Respiration,1,0.046297166610746961
+xgboost,subset_accuracy_k9,Torso Accel.,1,0.23718023139773034
+xgboost,subset_robust_k3,ECG/HRV,1,0.38888744061769642
+xgboost,subset_robust_k3,EDA,0.013333333333333334,0.0034933440235353527
+xgboost,subset_robust_k3,EMG,0,0
+xgboost,subset_robust_k3,Eye Tracking,0.92000000000000004,0.27793332316464991
+xgboost,subset_robust_k3,Forearm Accel.,0.066666666666666666,0.0068255879355841416
+xgboost,subset_robust_k3,Head Movement,0,0
+xgboost,subset_robust_k3,PPG,0,0
+xgboost,subset_robust_k3,Respiration,0.026666666666666668,0.0028089598176015127
+xgboost,subset_robust_k3,Torso Accel.,0.97333333333333338,0.32005134444093258
+xgboost,subset_robust_k5,ECG/HRV,1,0.36417540161597206
+xgboost,subset_robust_k5,EDA,0.44,0.053342218820593257
+xgboost,subset_robust_k5,EMG,0.18666666666666668,0.0035526362681672558
+xgboost,subset_robust_k5,Eye Tracking,0.98666666666666669,0.1991695999864706
+xgboost,subset_robust_k5,Forearm Accel.,0.54666666666666663,0.058712474124703297
+xgboost,subset_robust_k5,Head Movement,0.29333333333333333,0.021811362082641939
+xgboost,subset_robust_k5,PPG,0.053333333333333337,0.00012744451641439564
+xgboost,subset_robust_k5,Respiration,0.49333333333333335,0.038153700753166188
+xgboost,subset_robust_k5,Torso Accel.,1,0.26095516183187101
+xgboost,subset_robust_k7,ECG/HRV,1,0.38887130353949939
+xgboost,subset_robust_k7,EDA,0.71999999999999997,0.044333757689149218
+xgboost,subset_robust_k7,EMG,0.58666666666666667,0.0088427345122189787
+xgboost,subset_robust_k7,Eye Tracking,1,0.17784094255886415
+xgboost,subset_robust_k7,Forearm Accel.,0.80000000000000004,0.044229120330080356
+xgboost,subset_robust_k7,Head Movement,0.69333333333333336,0.03232776934801896
+xgboost,subset_robust_k7,PPG,0.41333333333333333,0.001163291477493722
+xgboost,subset_robust_k7,Respiration,0.80000000000000004,0.04361024509010946
+xgboost,subset_robust_k7,Torso Accel.,0.98666666666666669,0.25878083545456576
+xgboost,subset_robust_k9,ECG/HRV,1,0.36227191113519602
+xgboost,subset_robust_k9,EDA,1,0.060457341090688316
+xgboost,subset_robust_k9,EMG,1,0.022109141913356875
+xgboost,subset_robust_k9,Eye Tracking,1,0.16789011501073997
+xgboost,subset_robust_k9,Forearm Accel.,1,0.050684921343483888
+xgboost,subset_robust_k9,Head Movement,1,0.048266172082402893
+xgboost,subset_robust_k9,PPG,1,0.0048429994156547916
+xgboost,subset_robust_k9,Respiration,1,0.046297166610746961
+xgboost,subset_robust_k9,Torso Accel.,1,0.23718023139773034
+xgboost,weight_only,ECG/HRV,1,0.36227191113519602
+xgboost,weight_only,EDA,1,0.060457341090688316
+xgboost,weight_only,EMG,1,0.022109141913356875
+xgboost,weight_only,Eye Tracking,1,0.16789011501073994
+xgboost,weight_only,Forearm Accel.,1,0.050684921343483888
+xgboost,weight_only,Head Movement,1,0.048266172082402893
+xgboost,weight_only,PPG,1,0.0048429994156547916
+xgboost,weight_only,Respiration,1,0.046297166610746961
+xgboost,weight_only,Torso Accel.,1,0.23718023139773034

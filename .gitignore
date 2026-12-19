@@ -1,0 +1,12 @@
+# Outputs and authorized local data
+data_private/
+private_inputs/
+run_outputs/
+table7_check/
+validation/private_splits/
+**/__pycache__/
+.venv/
+*.xlsx
+*.joblib
+*.pkl
+*.env

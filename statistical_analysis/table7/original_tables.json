@@ -1,0 +1,464 @@
+[
+  [
+    [
+      "Group",
+      "Description",
+      "Features"
+    ],
+    [
+      "ECG/HRV",
+      "Cardiac interval and variability measures",
+      "86"
+    ],
+    [
+      "EDA",
+      "Electrodermal activity",
+      "12"
+    ],
+    [
+      "PPG",
+      "Photoplethysmographic measures",
+      "7"
+    ],
+    [
+      "EMG",
+      "Forearm muscle activity",
+      "26"
+    ],
+    [
+      "Respiration",
+      "Respiratory measures",
+      "29"
+    ],
+    [
+      "Eye Tracking",
+      "Gaze, pupil and eye-movement measures",
+      "51"
+    ],
+    [
+      "Forearm Accel.",
+      "Forearm acceleration",
+      "105"
+    ],
+    [
+      "Torso Accel.",
+      "Torso acceleration",
+      "103"
+    ],
+    [
+      "Head Movement",
+      "Head-motion measures",
+      "26"
+    ],
+    [
+      "Total",
+      "Nine disjoint groups",
+      "445"
+    ]
+  ],
+  [
+    [
+      "Classifier",
+      "Tuned parameters",
+      "Fixed implementation details"
+    ],
+    [
+      "XGBoost",
+      "Trees 100–400 in steps of 100; depth 1–3; learning rate 0.015–0.15 (log); minimum child weight 2–32 (log); subsample 0.7–1; gamma 0–5; alpha 0.00001–10 (log); lambda 1–100 (log).",
+      "Binary logistic objective; histogram trees; no additional class-weight multiplier."
+    ],
+    [
+      "Random forest",
+      "Trees 200–600 in steps of 100; depth 2–8; minimum leaf fraction 0.02–0.15; feature fraction sqrt, 0.25, 0.5 or 1.",
+      "Bootstrap sampling; Gini splits; no additional class weights."
+    ],
+    [
+      "RBF SVM",
+      "C 0.001–10 (log); gamma multiplier 0.01–10 (log).",
+      "Gamma = multiplier / fitted feature dimension; probability outputs supplied by the cross-fitted calibration."
+    ]
+  ],
+  [
+    [
+      "Design",
+      "XGB full",
+      "XGB pair",
+      "RF full",
+      "RF pair",
+      "SVM full",
+      "SVM pair"
+    ],
+    [
+      "No PCA learned weights",
+      "95.43",
+      "84.66",
+      "95.85",
+      "86.56",
+      "94.56",
+      "86.72"
+    ],
+    [
+      "No PCA equal weights",
+      "89.77",
+      "80.89",
+      "91.92",
+      "83.86",
+      "90.15",
+      "82.07"
+    ],
+    [
+      "Fixed PCA 95 equal",
+      "78.66",
+      "66.92",
+      "77.85",
+      "70.21",
+      "90.28",
+      "84.10"
+    ],
+    [
+      "Optimized PCA equal",
+      "71.97",
+      "62.67",
+      "74.17",
+      "66.38",
+      "86.67",
+      "79.31"
+    ],
+    [
+      "Joint PCA and weights",
+      "85.55",
+      "67.35",
+      "84.14",
+      "68.21",
+      "90.71",
+      "83.37"
+    ],
+    [
+      "Joint random search",
+      "84.19",
+      "65.70",
+      "84.27",
+      "70.20",
+      "89.24",
+      "83.29"
+    ]
+  ],
+  [
+    [
+      "Family",
+      "Groups",
+      "Accuracy-based selection",
+      "Accuracy-based selection",
+      "Accuracy-based selection",
+      "Loss-aware selection",
+      "Loss-aware selection",
+      "Loss-aware selection"
+    ],
+    [
+      "Family",
+      "Groups",
+      "Complete-input BA",
+      "Worst paired-loss BA",
+      "Mean active-pair BA",
+      "Complete-input BA",
+      "Worst paired-loss BA",
+      "Mean active-pair BA"
+    ],
+    [
+      "XGB",
+      "3",
+      "95.34",
+      "80.81",
+      "85.05",
+      "95.61",
+      "80.63",
+      "84.86"
+    ],
+    [
+      "XGB",
+      "5",
+      "95.42",
+      "84.10",
+      "90.41",
+      "94.97",
+      "84.08",
+      "90.32"
+    ],
+    [
+      "XGB",
+      "7",
+      "95.37",
+      "84.53",
+      "92.12",
+      "95.46",
+      "84.17",
+      "92.00"
+    ],
+    [
+      "XGB",
+      "9",
+      "95.43",
+      "84.66",
+      "92.92",
+      "95.43",
+      "84.66",
+      "92.92"
+    ],
+    [
+      "RF",
+      "3",
+      "94.19",
+      "80.44",
+      "84.35",
+      "94.87",
+      "80.94",
+      "84.51"
+    ],
+    [
+      "RF",
+      "5",
+      "95.37",
+      "85.17",
+      "90.53",
+      "96.05",
+      "85.53",
+      "90.89"
+    ],
+    [
+      "RF",
+      "7",
+      "95.93",
+      "86.54",
+      "92.48",
+      "95.71",
+      "85.45",
+      "92.27"
+    ],
+    [
+      "RF",
+      "9",
+      "95.85",
+      "86.56",
+      "93.32",
+      "95.85",
+      "86.56",
+      "93.32"
+    ],
+    [
+      "SVM",
+      "3",
+      "93.58",
+      "83.98",
+      "86.64",
+      "94.46",
+      "85.90",
+      "87.59"
+    ],
+    [
+      "SVM",
+      "5",
+      "94.59",
+      "86.98",
+      "90.92",
+      "94.60",
+      "87.81",
+      "91.16"
+    ],
+    [
+      "SVM",
+      "7",
+      "94.53",
+      "86.85",
+      "92.08",
+      "94.32",
+      "87.36",
+      "92.08"
+    ],
+    [
+      "SVM",
+      "9",
+      "94.56",
+      "86.72",
+      "92.67",
+      "94.56",
+      "86.72",
+      "92.67"
+    ]
+  ],
+  [
+    [
+      "Family",
+      "Loss-aware budget",
+      "Complete difference pp [95% CI]",
+      "Worst-pair difference pp [95% CI]"
+    ],
+    [
+      "XGB",
+      "3",
+      "+0.18 [-1.06, +1.21]",
+      "-4.02 [-6.97, -0.42]"
+    ],
+    [
+      "XGB",
+      "5",
+      "-0.46 [-1.13, +0.17]",
+      "-0.57 [-2.11, +0.80]"
+    ],
+    [
+      "RF",
+      "3",
+      "-0.98 [-2.22, +0.26]",
+      "-5.62 [-8.88, -0.26]"
+    ],
+    [
+      "RF",
+      "5",
+      "+0.20 [-0.37, +0.90]",
+      "-1.03 [-1.66, +1.22]"
+    ],
+    [
+      "SVM",
+      "3",
+      "-0.10 [-1.00, +0.79]",
+      "-0.82 [-3.29, +1.08]"
+    ],
+    [
+      "SVM",
+      "5",
+      "+0.04 [-0.38, +0.49]",
+      "+1.09 [-0.98, +1.97]"
+    ]
+  ],
+  [
+    [
+      "Family",
+      "Design",
+      "Input features",
+      "Bundle MB",
+      "Single run ms",
+      "Batch ms per run"
+    ],
+    [
+      "XGB",
+      "Learned 9",
+      "445.0",
+      "1.926",
+      "2.837",
+      "0.058"
+    ],
+    [
+      "XGB",
+      "Loss-aware 3",
+      "241.1",
+      "0.624",
+      "0.934",
+      "0.021"
+    ],
+    [
+      "XGB",
+      "Loss-aware 5",
+      "329.2",
+      "1.118",
+      "1.625",
+      "0.036"
+    ],
+    [
+      "XGB",
+      "Joint PCA",
+      "445.0",
+      "1.816",
+      "3.113",
+      "0.062"
+    ],
+    [
+      "RF",
+      "Learned 9",
+      "445.0",
+      "9.412",
+      "216.306",
+      "2.797"
+    ],
+    [
+      "RF",
+      "Loss-aware 3",
+      "245.2",
+      "2.232",
+      "59.381",
+      "0.788"
+    ],
+    [
+      "RF",
+      "Loss-aware 5",
+      "349.2",
+      "3.869",
+      "110.399",
+      "1.399"
+    ],
+    [
+      "RF",
+      "Joint PCA",
+      "445.0",
+      "8.114",
+      "205.164",
+      "2.623"
+    ],
+    [
+      "SVM",
+      "Learned 9",
+      "445.0",
+      "0.904",
+      "2.193",
+      "0.191"
+    ],
+    [
+      "SVM",
+      "Loss-aware 3",
+      "240.1",
+      "0.441",
+      "0.794",
+      "0.066"
+    ],
+    [
+      "SVM",
+      "Loss-aware 5",
+      "341.5",
+      "0.665",
+      "1.228",
+      "0.108"
+    ],
+    [
+      "SVM",
+      "Joint PCA",
+      "445.0",
+      "0.278",
+      "2.149",
+      "0.179"
+    ]
+  ],
+  [
+    [
+      "Modality",
+      "Initial planned pp",
+      "Repeated planned pp [95% CI]",
+      "Repeated frozen loss pp [95% CI]"
+    ],
+    [
+      "Forearm Accel.",
+      "+2.24",
+      "-0.03 [-1.41, +1.31]",
+      "-1.11 [-2.50, +0.21]"
+    ],
+    [
+      "PPG",
+      "+3.79",
+      "+0.78 [-0.24, +1.84]",
+      "+0.08 [-0.04, +0.21]"
+    ],
+    [
+      "Respiration",
+      "+2.83",
+      "+0.17 [-0.40, +0.84]",
+      "+0.06 [-0.21, +0.33]"
+    ]
+  ]
+]

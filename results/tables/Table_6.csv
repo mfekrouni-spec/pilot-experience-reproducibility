@@ -1,0 +1,13 @@
+﻿Control,"XGB
+full","XGB
+loss","RF
+full","RF
+loss","SVM
+full","SVM
+loss"
+No PCA learned weights,95.43,84.66,95.85,86.56,94.56,86.72
+No PCA equal weights,89.77,80.89,91.92,83.86,90.15,82.07
+Fixed PCA 95 equal,78.66,66.92,77.85,70.21,90.28,84.10
+Optimized PCA equal,71.97,62.67,74.17,66.38,86.67,79.31
+Joint PCA and weights,85.55,67.35,84.14,68.21,90.71,83.37
+Joint random search,84.19,65.70,84.27,70.20,89.24,83.29

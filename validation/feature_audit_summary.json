@@ -1,0 +1,59 @@
+{
+  "worksheet": "data",
+  "runs": 419,
+  "unique_pilots": 35,
+  "columns": 445,
+  "agreement_comparison_only_not_raw_regeneration": {
+    "ECG/HRV": {
+      "columns": 86,
+      "all_compared_values_match": 82
+    },
+    "EDA": {
+      "columns": 12,
+      "all_compared_values_match": 11
+    },
+    "PPG": {
+      "columns": 7,
+      "all_compared_values_match": 6
+    },
+    "EMG": {
+      "columns": 26,
+      "all_compared_values_match": 24
+    },
+    "Eye Tracking": {
+      "columns": 51,
+      "all_compared_values_match": 41
+    },
+    "Forearm Accel.": {
+      "columns": 105,
+      "all_compared_values_match": 96
+    },
+    "Respiration": {
+      "columns": 29,
+      "all_compared_values_match": 28
+    },
+    "Torso Accel.": {
+      "columns": 103,
+      "all_compared_values_match": 84
+    },
+    "Head Movement": {
+      "columns": 26,
+      "all_compared_values_match": 25
+    }
+  },
+  "columns_with_any_numeric_difference": 48,
+  "threshold": "numpy.isclose(rtol=2e-7, atol=2e-9), finite archived/base pairs; exact full-study historical preprocessing not established",
+  "head_pose_columns_in_eye_group": [
+    "fixation_duration_total",
+    "fixation_mean",
+    "fixation_std",
+    "scan_frequency",
+    "scan_amplitude",
+    "scan_entropy",
+    "dwell_cluster_variance",
+    "vertical_scan_amplitude",
+    "lateral_scan_amplitude",
+    "forward_scan_amplitude",
+    "scanpath_entropy"
+  ]
+}

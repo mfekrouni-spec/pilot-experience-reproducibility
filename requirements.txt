@@ -1,0 +1,12 @@
+# Recorded classification environment (Python 3.11.2).
+numpy==1.26.4
+scipy==1.17.1
+pandas==3.0.1
+scikit-learn==1.9.0
+xgboost==3.1.1
+optuna==4.0.0
+matplotlib==3.7.1
+openpyxl==3.1.5
+threadpoolctl==3.6.0
+joblib==1.5.3
+tabulate==0.10.0

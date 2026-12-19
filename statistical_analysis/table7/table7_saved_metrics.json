@@ -1,0 +1,407 @@
+{
+  "rows": [
+    [
+      "Family",
+      "Groups",
+      "Accuracy BA",
+      "Accuracy worst paired BA",
+      "Accuracy ROC AUC",
+      "Loss-aware BA",
+      "Loss-aware worst paired BA",
+      "Loss-aware ROC AUC"
+    ],
+    [
+      "XGB",
+      "3",
+      "95.34",
+      "80.81",
+      "0.9975",
+      "95.61",
+      "80.63",
+      "0.9974"
+    ],
+    [
+      "XGB",
+      "5",
+      "95.42",
+      "84.10",
+      "0.9977",
+      "94.97",
+      "84.08",
+      "0.9974"
+    ],
+    [
+      "XGB",
+      "7",
+      "95.37",
+      "84.53",
+      "0.9981",
+      "95.46",
+      "84.17",
+      "0.9977"
+    ],
+    [
+      "XGB",
+      "9",
+      "95.43",
+      "84.66",
+      "0.9983",
+      "95.43",
+      "84.66",
+      "0.9983"
+    ],
+    [
+      "RF",
+      "3",
+      "94.19",
+      "80.44",
+      "0.9963",
+      "94.87",
+      "80.94",
+      "0.9971"
+    ],
+    [
+      "RF",
+      "5",
+      "95.37",
+      "85.17",
+      "0.9978",
+      "96.05",
+      "85.53",
+      "0.9978"
+    ],
+    [
+      "RF",
+      "7",
+      "95.93",
+      "86.54",
+      "0.9985",
+      "95.71",
+      "85.45",
+      "0.9983"
+    ],
+    [
+      "RF",
+      "9",
+      "95.85",
+      "86.56",
+      "0.9987",
+      "95.85",
+      "86.56",
+      "0.9987"
+    ],
+    [
+      "SVM",
+      "3",
+      "93.58",
+      "83.98",
+      "0.9934",
+      "94.46",
+      "85.90",
+      "0.9955"
+    ],
+    [
+      "SVM",
+      "5",
+      "94.59",
+      "86.98",
+      "0.9961",
+      "94.60",
+      "87.81",
+      "0.9959"
+    ],
+    [
+      "SVM",
+      "7",
+      "94.53",
+      "86.85",
+      "0.9966",
+      "94.32",
+      "87.36",
+      "0.9964"
+    ],
+    [
+      "SVM",
+      "9",
+      "94.56",
+      "86.72",
+      "0.9969",
+      "94.56",
+      "86.72",
+      "0.9969"
+    ]
+  ],
+  "data": [
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 3,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.33540984760496,
+      "worst_paired_ba_pct": 80.81318410586705,
+      "complete_roc_auc": 0.9974624291697463
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 3,
+      "selector": "robust",
+      "method": "subset_robust_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.607116460775,
+      "worst_paired_ba_pct": 80.6319290465632,
+      "complete_roc_auc": 0.9974184352233133
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 5,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.42278182522085,
+      "worst_paired_ba_pct": 84.09874001337418,
+      "complete_roc_auc": 0.9976507232604793
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 5,
+      "selector": "robust",
+      "method": "subset_robust_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.97377960792595,
+      "worst_paired_ba_pct": 84.08360609580123,
+      "complete_roc_auc": 0.9974149157075987
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 7,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.36972512582268,
+      "worst_paired_ba_pct": 84.5264491605955,
+      "complete_roc_auc": 0.9981170590926688
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 7,
+      "selector": "robust",
+      "method": "subset_robust_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.45762503079575,
+      "worst_paired_ba_pct": 84.16939429134551,
+      "complete_roc_auc": 0.9977193538169148
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 9,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.43184457818604,
+      "worst_paired_ba_pct": 84.65570337521555,
+      "complete_roc_auc": 0.9982754372998276
+    },
+    {
+      "family": "xgboost",
+      "family_short": "XGB",
+      "groups": 9,
+      "selector": "robust",
+      "method": "subset_robust_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.43184457818604,
+      "worst_paired_ba_pct": 84.65570337521555,
+      "complete_roc_auc": 0.9982754372998276
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 3,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.19403090134797,
+      "worst_paired_ba_pct": 80.44222714954421,
+      "complete_roc_auc": 0.996274592616056
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 3,
+      "selector": "robust",
+      "method": "subset_robust_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.87127371273712,
+      "worst_paired_ba_pct": 80.93874282898672,
+      "complete_roc_auc": 0.9970893605039947
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 5,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.37078098053708,
+      "worst_paired_ba_pct": 85.16603315383804,
+      "complete_roc_auc": 0.9977651075212051
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 5,
+      "selector": "robust",
+      "method": "subset_robust_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 96.05207123499807,
+      "worst_paired_ba_pct": 85.52704747826701,
+      "complete_roc_auc": 0.9977915038890649
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 7,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.92932812445008,
+      "worst_paired_ba_pct": 86.53714848836799,
+      "complete_roc_auc": 0.9984778094534192
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 7,
+      "selector": "robust",
+      "method": "subset_robust_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.71217400485693,
+      "worst_paired_ba_pct": 85.45181782986661,
+      "complete_roc_auc": 0.9983071129412593
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 9,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.85154682715658,
+      "worst_paired_ba_pct": 86.56134515890612,
+      "complete_roc_auc": 0.9986819413648682
+    },
+    {
+      "family": "random_forest",
+      "family_short": "RF",
+      "groups": 9,
+      "selector": "robust",
+      "method": "subset_robust_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 95.85154682715658,
+      "worst_paired_ba_pct": 86.56134515890612,
+      "complete_roc_auc": 0.9986819413648682
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 3,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 93.5793474817865,
+      "worst_paired_ba_pct": 83.98268398268401,
+      "complete_roc_auc": 0.9934061873086264
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 3,
+      "selector": "robust",
+      "method": "subset_robust_k3",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.45861049519586,
+      "worst_paired_ba_pct": 85.89985218033998,
+      "complete_roc_auc": 0.9954950198852638
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 5,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.5874247703516,
+      "worst_paired_ba_pct": 86.9835110688769,
+      "complete_roc_auc": 0.9960739802203217
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 5,
+      "selector": "robust",
+      "method": "subset_robust_k5",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.59701545067398,
+      "worst_paired_ba_pct": 87.80672579453066,
+      "complete_roc_auc": 0.9959455178967374
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 7,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.53436807095343,
+      "worst_paired_ba_pct": 86.84660190757751,
+      "complete_roc_auc": 0.9965649526625137
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 7,
+      "selector": "robust",
+      "method": "subset_robust_k7",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.32478091014677,
+      "worst_paired_ba_pct": 87.35569985569987,
+      "complete_roc_auc": 0.9964382500967867
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 9,
+      "selector": "accuracy",
+      "method": "subset_accuracy_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.55557315313413,
+      "worst_paired_ba_pct": 86.71778763242177,
+      "complete_roc_auc": 0.9968729102875444
+    },
+    {
+      "family": "rbf_svm",
+      "family_short": "SVM",
+      "groups": 9,
+      "selector": "robust",
+      "method": "subset_robust_k9",
+      "n_evaluations": 15,
+      "complete_ba_pct": 94.55557315313413,
+      "worst_paired_ba_pct": 86.71778763242177,
+      "complete_roc_auc": 0.9968729102875444
+    }
+  ],
+  "verification": {
+    "all_24_complete_ba_roundings_match_original_table": true,
+    "all_24_worst_paired_ba_roundings_match_original_table": true,
+    "all_24_complete_ba_match_saved_interval_scores": true,
+    "nine_group_auc_equals_learned_reference_for_both_selectors": true
+  },
+  "notes": "Complete-input AUC is the arithmetic mean across 15 saved evaluations. BA is percent; AUC is on 0\u20131 scale. Worst paired BA is the minimum of mask-specific repeated means, taken from the saved interval summary. No new models, predictions, significance tests or confidence intervals were computed."
+}

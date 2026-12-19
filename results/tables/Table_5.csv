@@ -1,0 +1,4 @@
+﻿Classifier,Tuned parameters,Fixed implementation details
+XGBoost,Trees 100–400 in steps of 100; depth 1–3; learning rate 0.015–0.15 (log); minimum child weight 2–32 (log); subsample 0.7–1; gamma 0–5; alpha 0.00001–10 (log); lambda 1–100 (log).,Binary logistic objective; histogram trees; no additional class-weight multiplier.
+Random forest,"Trees 200–600 in steps of 100; depth 2–8; minimum leaf fraction 0.02–0.15; feature fraction sqrt, 0.25, 0.5 or 1.",Bootstrap sampling; Gini splits; no additional class weights.
+RBF SVM,C 0.001–10 (log); gamma multiplier 0.01–10 (log).,Gamma = multiplier / fitted feature dimension; probability outputs supplied by the cross-fitted calibration.
