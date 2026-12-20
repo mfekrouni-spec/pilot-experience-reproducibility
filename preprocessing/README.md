@@ -1,4 +1,6 @@
-# Signal processing and feature extraction
+# Signal preprocessing and feature extraction methods
+
+This guide describes the sampling rates, filters, wavelet settings and event definitions used to extract features from each signal group.
 
 The analysis used 445 features across nine signal groups. The [feature dictionary](../feature_dictionary.csv) gives the definition, unit and source of each column. The rates below describe the settings used by the extraction code. The [CogPilot data dictionary](https://physionet.org/content/virtual-reality-piloting/1.0.0/) describes device acquisition rates. These rates can differ.
 
