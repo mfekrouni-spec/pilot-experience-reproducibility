@@ -1,4 +1,4 @@
-# Figure guide
+# Manuscript figures and source plots
 
 The existing plot filenames follow the earlier numbering. Use the topic to match each plot to the current manuscript. Axis labels and presentation can differ between versions.
 
