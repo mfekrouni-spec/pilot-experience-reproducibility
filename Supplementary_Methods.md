@@ -1,4 +1,4 @@
-# Supplementary methods for signal selection in simulated flight
+# Supplementary methods: feature extraction, model evaluation and statistics
 
 ## S1. Analysis inputs and scope
 
