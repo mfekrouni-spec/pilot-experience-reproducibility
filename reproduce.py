@@ -1,4 +1,4 @@
-"""Check manuscript Table 9 or reconstruct the earlier table of aggregate scores."""
+"""Verify manuscript Table 9 or reproduce the archived Table 7 from saved aggregate results."""
 import argparse
 import csv
 from pathlib import Path
