@@ -1,4 +1,4 @@
-# Analysis instructions
+# Reproduction and analysis instructions
 
 Run each command from the repository root. Choose a new output directory for each table check.
 
