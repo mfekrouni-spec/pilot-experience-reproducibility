@@ -1,4 +1,13 @@
-﻿Classifier,Tuned parameters,Fixed implementation details
-XGBoost,Trees 100–400 in steps of 100; depth 1–3; learning rate 0.015–0.15 (log); minimum child weight 2–32 (log); subsample 0.7–1; gamma 0–5; alpha 0.00001–10 (log); lambda 1–100 (log).,Binary logistic objective; histogram trees; no additional class-weight multiplier.
-Random forest,"Trees 200–600 in steps of 100; depth 2–8; minimum leaf fraction 0.02–0.15; feature fraction sqrt, 0.25, 0.5 or 1.",Bootstrap sampling; Gini splits; no additional class weights.
-RBF SVM,C 0.001–10 (log); gamma multiplier 0.01–10 (log).,Gamma = multiplier / fitted feature dimension; probability outputs supplied by the cross-fitted calibration.
+﻿Measure,"Less experienced
+Mean [95% CI]","Experienced
+Mean [95% CI]","Difference
+[95% CI]","Adjusted
+p"
+RMSSD (ms),"59.9 [42.9, 83.5]","54.0 [33.0, 88.5]","−9.8% [−49.0, +59.5]",1.000
+Gaze index,"17.233 [17.055, 17.411]","17.004 [16.626, 17.382]","−0.229 [−0.633, +0.176]",1.000
+Torso SD (m/s²),"0.057 [0.048, 0.069]","0.046 [0.037, 0.058]","−19.3% [−38.8, +6.5]",0.997
+Flexor RMS (µV),"21.54 [17.45, 25.63]","19.81 [14.47, 25.16]","−1.73 [−8.15, +4.70]",0.907
+Extensor RMS (µV),"22.24 [16.69, 27.79]","21.18 [17.91, 24.44]","−1.06 [−7.29, +5.16]",0.931
+Median NN (ms),"814.3 [757.7, 870.9]","923.4 [858.8, 987.9]","+109.0 [+27.2, +190.8]",0.438
+Right pupil (mm),"3.67 [3.40, 3.93]","3.09 [2.78, 3.40]","−0.58 [−0.96, −0.19]",0.438
+Left pupil (mm),"3.55 [3.28, 3.81]","3.05 [2.70, 3.39]","−0.50 [−0.91, −0.08]",0.438

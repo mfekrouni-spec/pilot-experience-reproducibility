@@ -1,19 +1,4 @@
-﻿Family,Groups,"Accuracy
-BA","Accuracy
-loss BA","Accuracy
-AUC","Loss-aware
-BA","Loss-aware
-loss BA","Loss-aware
-AUC"
-XGB,3,95.34,80.81,0.9975,95.61,80.63,0.9974
-XGB,5,95.42,84.10,0.9977,94.97,84.08,0.9974
-XGB,7,95.37,84.53,0.9981,95.46,84.17,0.9977
-XGB,9,95.43,84.66,0.9983,95.43,84.66,0.9983
-RF,3,94.19,80.44,0.9963,94.87,80.94,0.9971
-RF,5,95.37,85.17,0.9978,96.05,85.53,0.9978
-RF,7,95.93,86.54,0.9985,95.71,85.45,0.9983
-RF,9,95.85,86.56,0.9987,95.85,86.56,0.9987
-SVM,3,93.58,83.98,0.9934,94.46,85.90,0.9955
-SVM,5,94.59,86.98,0.9961,94.60,87.81,0.9959
-SVM,7,94.53,86.85,0.9966,94.32,87.36,0.9964
-SVM,9,94.56,86.72,0.9969,94.56,86.72,0.9969
+﻿Classifier,Tuned parameters,Fixed implementation details
+XGBoost,Trees 100–400 in steps of 100; depth 1–3; learning rate 0.015–0.15 (log); minimum child weight 2–32 (log); subsample 0.7–1; gamma 0–5; alpha 0.00001–10 (log); lambda 1–100 (log).,Binary logistic objective; histogram trees; no additional class-weight multiplier.
+Random forest,"Trees 200–600 in steps of 100; depth 2–8; minimum leaf fraction 0.02–0.15; feature fraction sqrt, 0.25, 0.5 or 1.",Bootstrap sampling; Gini splits; no additional class weights.
+RBF SVM,C 0.001–10 (log); gamma multiplier 0.01–10 (log).,Gamma = multiplier / fitted feature dimension; probability outputs supplied by the cross-fitted calibration.

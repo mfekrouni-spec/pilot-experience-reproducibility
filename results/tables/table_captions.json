@@ -34,7 +34,7 @@
       ],
       [
         "Eye Tracking",
-        "Gaze, pupil and eye-movement measures",
+        "40 ocular measures and 11 head-pose measures",
         "51"
       ],
       [
@@ -58,76 +58,76 @@
         "445"
       ]
     ],
-    "footnote": "ECG: electrocardiography; HRV: heart-rate variability; EDA: electrodermal activity; PPG: photoplethysmography; EMG: electromyography. A group is a prediction branch and need not correspond to a separate device."
+    "footnote": "ECG denotes electrocardiography, HRV heart rate variability, EDA electrodermal activity, PPG photoplethysmography and EMG electromyography. A signal group is a classifier branch. Multiple groups may share a device."
   },
   {
     "caption": "Table 2 Flight-error comparisons across all eight outcomes",
     "rows": [
       [
         "Outcome",
-        "Less experienced\nmean",
-        "Experienced\nmean",
+        "Less experienced\nMean [95% CI]",
+        "Experienced\nMean [95% CI]",
         "Mean difference\n[95% CI]",
-        "Adjusted p"
+        "Adjusted\np"
       ],
       [
         "Overall",
-        "4,240.5",
-        "2,295.3",
-        "-1,945.2\n[-2,924.0, -913.8]",
+        "4,240.5 [3,445.7, 5,034.1]",
+        "2,295.3 [1,779.1, 2,977.7]",
+        "−1,945.2 [−2,924.0, −913.8]",
         "0.058"
       ],
       [
-        "Condition 1",
-        "3,732.6",
-        "1,863.0",
-        "-1,869.6\n[-3,020.2, -787.9]",
+        "C1",
+        "3,732.6 [2,838.1, 4,759.2]",
+        "1,863.0 [1,377.3, 2,488.0]",
+        "−1,869.6 [−3,020.2, −787.9]",
         "0.058"
       ],
       [
-        "Condition 2",
-        "3,399.0",
-        "1,956.8",
-        "-1,442.2\n[-2,562.9, -322.1]",
+        "C2",
+        "3,399.0 [2,612.3, 4,333.2]",
+        "1,956.8 [1,379.2, 2,751.2]",
+        "−1,442.2 [−2,562.9, −322.1]",
         "0.088"
       ],
       [
-        "Condition 3",
-        "4,415.3",
-        "2,268.4",
-        "-2,146.9\n[-3,468.3, -877.1]",
+        "C3",
+        "4,415.3 [3,373.9, 5,583.7]",
+        "2,268.4 [1,706.6, 3,015.3]",
+        "−2,146.9 [−3,468.3, −877.1]",
         "0.081"
       ],
       [
-        "Condition 4",
-        "5,415.1",
-        "3,093.2",
-        "-2,321.9\n[-3,532.6, -1,101.6]",
+        "C4",
+        "5,415.1 [4,408.0, 6,445.0]",
+        "3,093.2 [2,468.9, 3,791.8]",
+        "−2,321.9 [−3,532.6, −1,101.6]",
         "0.081"
       ],
       [
-        "2 minus 1 change",
-        "-333.6",
-        "93.8",
-        "427.4\n[-502.1, 1,431.3]",
+        "C2 − C1",
+        "−333.6 [−1,274.3, 528.6]",
+        "93.8 [−245.1, 462.5]",
+        "+427.4 [−502.1, +1,431.3]",
         "0.985"
       ],
       [
-        "3 minus 1 change",
-        "682.7",
-        "405.4",
-        "-277.3\n[-1,472.5, 810.7]",
+        "C3 − C1",
+        "682.7 [−374.9, 1,850.4]",
+        "405.4 [173.4, 644.7]",
+        "−277.3 [−1,472.5, +810.7]",
         "1.000"
       ],
       [
-        "4 minus 1 change",
-        "1,682.5",
-        "1,230.2",
-        "-452.3\n[-1,555.2, 634.8]",
+        "C4 − C1",
+        "1,682.5 [730.6, 2,671.5]",
+        "1,230.2 [766.2, 1,750.4]",
+        "−452.3 [−1,555.2, +634.8]",
         "1.000"
       ]
     ],
-    "footnote": "n = 24 less-experienced and 11 experienced participants throughout. Differences are experienced minus less experienced, on the recorded scale. Change outcomes subtract condition 1 within participant. Intervals describe mean differences and are marginal, without multiplicity adjustment. Two-sided Mann\u2013Whitney p-values are Holm-adjusted across all eight comparisons. Tests and intervals address different summaries and error criteria."
+    "footnote": "Means and differences are shown with marginal 95% bootstrap CIs. Group differences subtract the less experienced mean (n = 24) from the experienced mean (n = 11). Changes are computed within pilot. Adjusted p values refer to Holm-adjusted Mann–Whitney tests across eight outcomes. C1–C4 denote flight conditions."
   },
   {
     "caption": "Table 3 Paired differences from learned nine-group references",
@@ -175,7 +175,7 @@
         "+1.09 [-0.98, +1.97]"
       ]
     ],
-    "footnote": "Differences are balanced-accuracy percentage points (pp). Reduced configurations use loss-aware selection. Worst pair is the minimum across repeated mean scores for 36 paired-loss scenarios. Marginal whole-participant 95% intervals condition on fitted predictions. Approximate simultaneous bands across 273 contrasts were wider and did not establish complete-input superiority for a reduced configuration."
+    "footnote": "Differences are balanced-accuracy percentage points (pp). Reduced configurations use loss-aware selection. Worst pair is the minimum across repeated mean scores for 36 paired-loss scenarios. Marginal whole-participant 95% intervals condition on fitted predictions. Approximate simultaneous bands across 273 contrasts were wider."
   },
   {
     "caption": "Table 4 Input requirements and computational resources",
@@ -285,10 +285,148 @@
         "0.179"
       ]
     ],
-    "footnote": "Learned 9 denotes the nine-group reference without PCA; reduced configurations use loss-aware selection. Feature counts are means across selected systems. Storage and times are medians across five benchmark folds, with seven timing repetitions per fold. MB = 1,000,000 bytes. Timing begins with precomputed features. Storage is serialized model size, not peak RAM."
+    "footnote": "Learned 9 denotes the nine-group reference without PCA. Reduced configurations use loss-aware selection. Feature counts are means across selected systems. Storage and times are medians across five benchmark folds, with seven timing repetitions per fold. MB = 1,000,000 bytes. Timing begins with precomputed features. Storage is serialized model size, not peak RAM."
   },
   {
-    "caption": "Table 5 Classifier tuning ranges",
+    "caption": "Table 5 Physiological and behavioral measures by recorded flight experience",
+    "rows": [
+      [
+        "Measure",
+        "Less experienced\nMean [95% CI]",
+        "Experienced\nMean [95% CI]",
+        "Difference\n[95% CI]",
+        "Adjusted\np"
+      ],
+      [
+        "RMSSD (ms)",
+        "59.9 [42.9, 83.5]",
+        "54.0 [33.0, 88.5]",
+        "−9.8% [−49.0, +59.5]",
+        "1.000"
+      ],
+      [
+        "Gaze index",
+        "17.233 [17.055, 17.411]",
+        "17.004 [16.626, 17.382]",
+        "−0.229 [−0.633, +0.176]",
+        "1.000"
+      ],
+      [
+        "Torso SD (m/s²)",
+        "0.057 [0.048, 0.069]",
+        "0.046 [0.037, 0.058]",
+        "−19.3% [−38.8, +6.5]",
+        "0.997"
+      ],
+      [
+        "Flexor RMS (µV)",
+        "21.54 [17.45, 25.63]",
+        "19.81 [14.47, 25.16]",
+        "−1.73 [−8.15, +4.70]",
+        "0.907"
+      ],
+      [
+        "Extensor RMS (µV)",
+        "22.24 [16.69, 27.79]",
+        "21.18 [17.91, 24.44]",
+        "−1.06 [−7.29, +5.16]",
+        "0.931"
+      ],
+      [
+        "Median NN (ms)",
+        "814.3 [757.7, 870.9]",
+        "923.4 [858.8, 987.9]",
+        "+109.0 [+27.2, +190.8]",
+        "0.438"
+      ],
+      [
+        "Right pupil (mm)",
+        "3.67 [3.40, 3.93]",
+        "3.09 [2.78, 3.40]",
+        "−0.58 [−0.96, −0.19]",
+        "0.438"
+      ],
+      [
+        "Left pupil (mm)",
+        "3.55 [3.28, 3.81]",
+        "3.05 [2.70, 3.39]",
+        "−0.50 [−0.91, −0.08]",
+        "0.438"
+      ]
+    ],
+    "footnote": "Group differences compare 11 experienced with 24 less experienced pilots. RMSSD and torso SD are geometric means with relative differences in percent. All other entries are arithmetic means and differences in the stated units. CIs are pointwise. The first three rows use Holm adjustment across nine tests. The remaining rows illustrate the 445-feature screen with Benjamini–Hochberg adjustment for experience. RMS = root mean square amplitude. NN = interval between successive detected normal beats. Pupil values use the original eye summaries."
+  },
+  {
+    "caption": "Table 6 Within-pilot changes from clear weather to restricted visibility with wind and turbulence",
+    "rows": [
+      [
+        "Measure",
+        "Condition 1\nMean [95% CI]",
+        "Condition 4\nMean [95% CI]",
+        "Change\n[95% CI]",
+        "Adjusted\np"
+      ],
+      [
+        "RMSSD (ms)",
+        "61.4 [46.3, 81.5]",
+        "56.0 [43.2, 72.7]",
+        "−8.8% [−20.4, +4.5]",
+        "1.000"
+      ],
+      [
+        "Gaze index",
+        "16.951 [16.799, 17.102]",
+        "17.329 [17.143, 17.516]",
+        "+0.379 [+0.294, +0.463]",
+        "<0.001"
+      ],
+      [
+        "Torso SD (m/s²)",
+        "0.053 [0.045, 0.062]",
+        "0.056 [0.048, 0.065]",
+        "+5.5% [−4.8, +16.9]",
+        "1.000"
+      ],
+      [
+        "Flexor RMS (µV)",
+        "19.96 [16.83, 23.08]",
+        "23.24 [19.67, 26.81]",
+        "+3.28 [+1.60, +4.97]",
+        "<0.001"
+      ],
+      [
+        "Extensor RMS (µV)",
+        "21.06 [17.49, 24.63]",
+        "24.07 [19.80, 28.34]",
+        "+3.01 [+1.30, +4.73]",
+        "0.006"
+      ],
+      [
+        "Median NN (ms)",
+        "867.4 [814.4, 920.3]",
+        "832.5 [785.8, 879.3]",
+        "−34.8 [−75.0, +5.4]",
+        "0.004"
+      ],
+      [
+        "Right pupil (mm)",
+        "3.43 [3.21, 3.66]",
+        "3.51 [3.29, 3.72]",
+        "+0.07 [+0.01, +0.14]",
+        "0.112"
+      ],
+      [
+        "Left pupil (mm)",
+        "3.39 [3.18, 3.61]",
+        "3.38 [3.16, 3.60]",
+        "−0.01 [−0.11, +0.09]",
+        "0.987"
+      ]
+    ],
+    "footnote": "All 35 pilots contributed to each mean. Changes are paired comparisons of condition 4 with condition 1, with pointwise CIs. Adjusted p values test variation across all four conditions. The first three rows use Holm adjustment and the others use Benjamini–Hochberg adjustment across 445 condition tests. Units and transformations follow Table 5. Online Resource 1 (sheets S1 and S5) gives means for all four conditions."
+  },
+  {
+    "caption": "Table 7 Classifier tuning ranges",
     "rows": [
       [
         "Classifier",
@@ -297,225 +435,323 @@
       ],
       [
         "XGBoost",
-        "Trees 100\u2013400 in steps of 100; depth 1\u20133; learning rate 0.015\u20130.15 (log); minimum child weight 2\u201332 (log); subsample 0.7\u20131; gamma 0\u20135; alpha 0.00001\u201310 (log); lambda 1\u2013100 (log).",
+        "Trees 100–400 in steps of 100; depth 1–3; learning rate 0.015–0.15 (log); minimum child weight 2–32 (log); subsample 0.7–1; gamma 0–5; alpha 0.00001–10 (log); lambda 1–100 (log).",
         "Binary logistic objective; histogram trees; no additional class-weight multiplier."
       ],
       [
         "Random forest",
-        "Trees 200\u2013600 in steps of 100; depth 2\u20138; minimum leaf fraction 0.02\u20130.15; feature fraction sqrt, 0.25, 0.5 or 1.",
+        "Trees 200–600 in steps of 100; depth 2–8; minimum leaf fraction 0.02–0.15; feature fraction sqrt, 0.25, 0.5 or 1.",
         "Bootstrap sampling; Gini splits; no additional class weights."
       ],
       [
         "RBF SVM",
-        "C 0.001\u201310 (log); gamma multiplier 0.01\u201310 (log).",
+        "C 0.001–10 (log); gamma multiplier 0.01–10 (log).",
         "Gamma = multiplier / fitted feature dimension; probability outputs supplied by the cross-fitted calibration."
       ]
     ],
     "footnote": "All branches used balanced sample weights, eight tuning trials and three tuning folds. Log indicates logarithmic sampling. Preprocessing was refitted within tuning folds."
   },
   {
-    "caption": "Table 6 Complete-input and worst paired-loss balanced accuracy for all controls",
+    "caption": "Table 8 Complete-input and worst paired-loss balanced accuracy for all controls",
     "rows": [
       [
         "Control",
-        "XGB\nfull",
-        "XGB\nloss",
-        "RF\nfull",
-        "RF\nloss",
-        "SVM\nfull",
-        "SVM\nloss"
+        "XGB [95% CI]",
+        "RF [95% CI]",
+        "SVM [95% CI]"
       ],
       [
         "No PCA learned weights",
-        "95.43",
-        "84.66",
-        "95.85",
-        "86.56",
-        "94.56",
-        "86.72"
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]",
+        "95.85 [92.71, 98.30]\n86.56 [79.05, 89.50]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
       ],
       [
         "No PCA equal weights",
-        "89.77",
-        "80.89",
-        "91.92",
-        "83.86",
-        "90.15",
-        "82.07"
+        "89.77 [84.72, 94.44]\n80.89 [73.32, 87.92]",
+        "91.92 [88.51, 95.33]\n83.86 [76.89, 89.17]",
+        "90.15 [84.60, 95.45]\n82.07 [73.99, 88.13]"
       ],
       [
         "Fixed PCA 95 equal",
-        "78.66",
-        "66.92",
-        "77.85",
-        "70.21",
-        "90.28",
-        "84.10"
+        "78.66 [70.45, 86.87]\n66.92 [58.46, 75.25]",
+        "77.85 [68.32, 87.57]\n70.21 [61.05, 78.29]",
+        "90.28 [85.48, 95.08]\n84.10 [75.90, 89.22]"
       ],
       [
         "Optimized PCA equal",
-        "71.97",
-        "62.67",
-        "74.17",
-        "66.38",
-        "86.67",
-        "79.31"
+        "71.97 [63.42, 80.81]\n62.67 [55.74, 69.16]",
+        "74.17 [64.87, 83.49]\n66.38 [58.08, 74.34]",
+        "86.67 [80.91, 92.40]\n79.31 [71.36, 84.31]"
       ],
       [
         "Joint PCA and weights",
-        "85.55",
-        "67.35",
-        "84.14",
-        "68.21",
-        "90.71",
-        "83.37"
+        "85.55 [78.94, 90.95]\n67.35 [60.97, 74.37]",
+        "84.14 [75.68, 91.25]\n68.21 [61.62, 75.35]",
+        "90.71 [86.63, 94.54]\n83.37 [78.40, 86.74]"
       ],
       [
         "Joint random search",
-        "84.19",
-        "65.70",
-        "84.27",
-        "70.20",
-        "89.24",
-        "83.29"
+        "84.19 [77.50, 89.78]\n65.70 [59.29, 72.81]",
+        "84.27 [75.93, 91.33]\n70.20 [63.46, 76.27]",
+        "89.24 [84.63, 93.48]\n83.29 [77.69, 86.58]"
       ]
     ],
-    "footnote": "Values are percentages averaged across 15 evaluations. Full: all inputs available. Loss: worst of 36 paired-loss scenarios after averaging within scenario. No PCA learned weights is the main reference. Fixed PCA 95 retains 95% of variance within each group. All controls require all nine signal groups."
+    "footnote": "Each cell reports complete-input BA on the first line and worst paired-loss BA on the second, in percent [95% CI]. All controls use nine groups. The first row is the main reference. Fixed PCA 95 retains 95% of within-group variance. The worst pair minimizes the mean score over 15 evaluations."
   },
   {
-    "caption": "Table 7 Classification across group counts and selection rules",
+    "caption": "Table 9 Classification across group counts and selection rules",
     "rows": [
       [
-        "Family",
-        "Groups",
-        "Accuracy\nBA",
-        "Accuracy\nloss BA",
-        "Accuracy\nAUC",
-        "Loss-aware\nBA",
-        "Loss-aware\nloss BA",
-        "Loss-aware\nAUC"
+        "Model and\ngroups",
+        "Accuracy rule\nFull [95% CI]",
+        "Accuracy rule\nLoss [95% CI]",
+        "Loss-aware rule\nFull [95% CI]",
+        "Loss-aware rule\nLoss [95% CI]"
       ],
       [
-        "XGB",
-        "3",
-        "95.34",
-        "80.81",
-        "0.9975",
-        "95.61",
-        "80.63",
-        "0.9974"
+        "XGB, 3",
+        "95.34 [92.37, 97.92]",
+        "80.81 [73.65, 85.89]",
+        "95.61 [92.81, 98.16]",
+        "80.63 [73.21, 85.76]"
       ],
       [
-        "XGB",
-        "5",
-        "95.42",
-        "84.10",
-        "0.9977",
-        "94.97",
-        "84.08",
-        "0.9974"
+        "XGB, 5",
+        "95.42 [92.81, 97.83]",
+        "84.10 [76.97, 88.23]",
+        "94.97 [92.60, 97.24]",
+        "84.08 [77.25, 88.13]"
       ],
       [
-        "XGB",
-        "7",
-        "95.37",
-        "84.53",
-        "0.9981",
-        "95.46",
-        "84.17",
-        "0.9977"
+        "XGB, 7",
+        "95.37 [92.68, 97.92]",
+        "84.53 [77.50, 88.71]",
+        "95.46 [92.90, 97.85]",
+        "84.17 [77.08, 88.32]"
       ],
       [
-        "XGB",
-        "9",
-        "95.43",
-        "84.66",
-        "0.9983",
-        "95.43",
-        "84.66",
-        "0.9983"
+        "XGB, 9",
+        "95.43 [92.74, 97.97]",
+        "84.66 [77.45, 88.94]",
+        "95.43 [92.74, 97.97]",
+        "84.66 [77.45, 88.94]"
       ],
       [
-        "RF",
-        "3",
-        "94.19",
-        "80.44",
-        "0.9963",
-        "94.87",
-        "80.94",
-        "0.9971"
+        "RF, 3",
+        "94.19 [90.41, 97.09]",
+        "80.44 [73.24, 85.12]",
+        "94.87 [91.13, 97.57]",
+        "80.94 [73.19, 85.53]"
       ],
       [
-        "RF",
-        "5",
-        "95.37",
-        "85.17",
-        "0.9978",
-        "96.05",
-        "85.53",
-        "0.9978"
+        "RF, 5",
+        "95.37 [92.24, 97.84]",
+        "85.17 [78.10, 88.25]",
+        "96.05 [93.52, 98.12]",
+        "85.53 [78.72, 89.47]"
       ],
       [
-        "RF",
-        "7",
-        "95.93",
-        "86.54",
-        "0.9985",
-        "95.71",
-        "85.45",
-        "0.9983"
+        "RF, 7",
+        "95.93 [92.78, 98.35]",
+        "86.54 [79.13, 89.29]",
+        "95.71 [92.61, 98.13]",
+        "85.45 [78.42, 88.81]"
       ],
       [
-        "RF",
-        "9",
-        "95.85",
-        "86.56",
-        "0.9987",
-        "95.85",
-        "86.56",
-        "0.9987"
+        "RF, 9",
+        "95.85 [92.71, 98.30]",
+        "86.56 [79.05, 89.50]",
+        "95.85 [92.71, 98.30]",
+        "86.56 [79.05, 89.50]"
       ],
       [
-        "SVM",
-        "3",
-        "93.58",
-        "83.98",
-        "0.9934",
-        "94.46",
-        "85.90",
-        "0.9955"
+        "SVM, 3",
+        "93.58 [88.53, 97.31]",
+        "83.98 [78.45, 88.33]",
+        "94.46 [90.13, 97.79]",
+        "85.90 [79.23, 89.60]"
       ],
       [
-        "SVM",
-        "5",
-        "94.59",
-        "86.98",
-        "0.9961",
-        "94.60",
-        "87.81",
-        "0.9959"
+        "SVM, 5",
+        "94.59 [90.35, 97.75]",
+        "86.98 [81.09, 90.23]",
+        "94.60 [90.01, 97.82]",
+        "87.81 [81.73, 90.68]"
       ],
       [
-        "SVM",
-        "7",
-        "94.53",
-        "86.85",
-        "0.9966",
-        "94.32",
-        "87.36",
-        "0.9964"
+        "SVM, 7",
+        "94.53 [90.06, 97.83]",
+        "86.85 [80.84, 90.37]",
+        "94.32 [89.81, 97.68]",
+        "87.36 [81.34, 90.47]"
       ],
       [
-        "SVM",
-        "9",
-        "94.56",
-        "86.72",
-        "0.9969",
-        "94.56",
-        "86.72",
-        "0.9969"
+        "SVM, 9",
+        "94.56 [89.95, 97.94]",
+        "86.72 [80.70, 90.40]",
+        "94.56 [89.95, 97.94]",
+        "86.72 [80.70, 90.40]"
       ]
     ],
-    "footnote": "Accuracy and loss-aware denote the two selection rules. BA and loss BA are percentages. AUC is complete-input ROC AUC on a 0\u20131 scale. Complete-input BA and AUC average 15 evaluations. Loss BA is the minimum of the 36 scenario-specific mean scores. Both nine-group rules reproduce the learned control without PCA. AUC is not reported for loss scenarios."
+    "footnote": "Full denotes complete-input BA and loss denotes worst paired-loss BA, in percent [95% CI]. The nine-group rules returned the main reference at the two-point allowance. Intervals in Tables 8–10 use whole-pilot resampling within experience groups, conditional on the fitted predictions."
+  },
+  {
+    "caption": "Table 10 Sensitivity to the complete-input accuracy allowance",
+    "rows": [
+      [
+        "Classifier",
+        "Allowance",
+        "3 groups\nBA [95% CI]",
+        "5 groups\nBA [95% CI]",
+        "7 groups\nBA [95% CI]",
+        "9 groups\nBA [95% CI]"
+      ],
+      [
+        "XGB",
+        "0 pp",
+        "95.31 [92.23, 97.92]\n80.91 [73.69, 86.00]",
+        "95.43 [92.87, 97.80]\n84.10 [76.96, 88.20]",
+        "95.46 [92.86, 97.94]\n84.58 [77.52, 88.76]",
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]"
+      ],
+      [
+        "XGB",
+        "0.5 pp",
+        "95.76 [92.71, 98.30]\n81.28 [73.36, 86.43]",
+        "95.57 [93.13, 97.84]\n83.87 [76.77, 87.93]",
+        "95.45 [92.86, 97.93]\n84.33 [77.17, 88.66]",
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]"
+      ],
+      [
+        "XGB",
+        "1 pp",
+        "95.97 [92.95, 98.48]\n81.27 [73.16, 86.46]",
+        "95.53 [93.13, 97.78]\n83.52 [76.43, 87.83]",
+        "95.55 [92.94, 98.03]\n84.54 [77.53, 88.60]",
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]"
+      ],
+      [
+        "XGB",
+        "2 pp",
+        "95.61 [92.81, 98.16]\n80.63 [73.21, 85.76]",
+        "94.97 [92.60, 97.24]\n84.08 [77.25, 88.13]",
+        "95.46 [92.90, 97.85]\n84.17 [77.08, 88.32]",
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]"
+      ],
+      [
+        "XGB",
+        "3 pp",
+        "95.23 [92.21, 97.96]\n80.43 [73.04, 85.87]",
+        "94.40 [91.65, 96.97]\n84.28 [77.36, 88.63]",
+        "95.29 [92.59, 97.80]\n83.98 [76.77, 88.36]",
+        "95.43 [92.74, 97.97]\n84.66 [77.45, 88.94]"
+      ],
+      [
+        "XGB",
+        "5 pp",
+        "95.20 [92.17, 97.91]\n80.38 [73.04, 85.89]",
+        "94.31 [91.28, 97.09]\n83.74 [77.10, 89.01]",
+        "95.17 [92.59, 97.62]\n84.03 [76.55, 88.55]",
+        "95.49 [92.85, 97.98]\n84.71 [77.63, 88.97]"
+      ],
+      [
+        "RF",
+        "0 pp",
+        "94.22 [90.41, 97.13]\n80.44 [73.24, 85.12]",
+        "95.28 [92.14, 97.79]\n85.11 [78.16, 88.20]",
+        "95.90 [92.82, 98.30]\n86.50 [79.11, 89.34]",
+        "95.85 [92.71, 98.30]\n86.56 [79.05, 89.50]"
+      ],
+      [
+        "RF",
+        "0.5 pp",
+        "94.52 [90.81, 97.30]\n80.64 [73.31, 85.33]",
+        "95.45 [92.33, 97.94]\n85.35 [78.43, 88.45]",
+        "95.83 [92.73, 98.24]\n86.20 [78.95, 89.20]",
+        "95.85 [92.71, 98.30]\n86.56 [79.05, 89.50]"
+      ],
+      [
+        "RF",
+        "1 pp",
+        "94.69 [90.88, 97.43]\n80.93 [73.26, 85.56]",
+        "95.69 [92.92, 97.92]\n84.89 [78.04, 88.59]",
+        "95.74 [92.58, 98.18]\n85.76 [78.59, 88.93]",
+        "95.85 [92.71, 98.30]\n86.56 [79.05, 89.50]"
+      ],
+      [
+        "RF",
+        "2 pp",
+        "94.87 [91.13, 97.57]\n80.94 [73.19, 85.53]",
+        "96.05 [93.52, 98.12]\n85.53 [78.72, 89.47]",
+        "95.71 [92.61, 98.13]\n85.45 [78.42, 88.81]",
+        "95.85 [92.71, 98.30]\n86.56 [79.05, 89.50]"
+      ],
+      [
+        "RF",
+        "3 pp",
+        "94.71 [91.35, 97.23]\n80.82 [73.45, 85.22]",
+        "95.84 [93.58, 97.77]\n86.45 [79.95, 90.69]",
+        "95.70 [92.88, 97.96]\n85.21 [78.23, 89.04]",
+        "95.83 [92.58, 98.32]\n86.52 [79.00, 89.48]"
+      ],
+      [
+        "RF",
+        "5 pp",
+        "94.85 [91.91, 97.15]\n80.89 [73.79, 85.26]",
+        "95.93 [94.17, 97.62]\n87.12 [80.46, 91.08]",
+        "95.17 [92.73, 97.31]\n86.46 [79.72, 90.44]",
+        "95.83 [92.58, 98.32]\n86.52 [79.00, 89.48]"
+      ],
+      [
+        "SVM",
+        "0 pp",
+        "93.60 [88.52, 97.35]\n83.98 [78.45, 88.34]",
+        "94.60 [90.36, 97.76]\n87.04 [81.24, 90.24]",
+        "94.50 [90.00, 97.83]\n86.84 [80.75, 90.44]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ],
+      [
+        "SVM",
+        "0.5 pp",
+        "94.31 [90.06, 97.64]\n85.84 [79.75, 89.60]",
+        "94.70 [90.47, 97.83]\n87.20 [81.30, 90.34]",
+        "94.54 [90.08, 97.83]\n86.96 [80.93, 90.47]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ],
+      [
+        "SVM",
+        "1 pp",
+        "94.35 [90.07, 97.71]\n85.99 [79.84, 89.71]",
+        "94.99 [91.00, 98.00]\n87.77 [81.50, 90.49]",
+        "94.58 [90.33, 97.78]\n87.39 [81.43, 90.63]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ],
+      [
+        "SVM",
+        "2 pp",
+        "94.46 [90.13, 97.79]\n85.90 [79.23, 89.60]",
+        "94.60 [90.01, 97.82]\n87.81 [81.73, 90.68]",
+        "94.32 [89.81, 97.68]\n87.36 [81.34, 90.47]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ],
+      [
+        "SVM",
+        "3 pp",
+        "94.49 [90.22, 97.78]\n85.95 [79.24, 89.61]",
+        "94.71 [90.43, 97.84]\n87.90 [81.95, 90.57]",
+        "94.35 [89.86, 97.62]\n87.34 [81.30, 90.35]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ],
+      [
+        "SVM",
+        "5 pp",
+        "94.55 [90.32, 97.83]\n85.99 [79.18, 89.62]",
+        "94.40 [89.96, 97.74]\n87.41 [81.62, 90.23]",
+        "94.00 [89.84, 97.21]\n87.21 [81.37, 90.14]",
+        "94.56 [89.95, 97.94]\n86.72 [80.70, 90.40]"
+      ]
+    ],
+    "footnote": "The CSV combines the three panels using a classifier column. Each cell gives the complete-input BA on the first line and worst paired-loss BA on the second, in percent [95% CI]. The main allowance was two percentage points (2 pp). All allowances use the same held-out runs and 36 pairs."
   }
 ]

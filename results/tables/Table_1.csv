@@ -4,7 +4,7 @@ EDA,Electrodermal activity,12
 PPG,Photoplethysmographic measures,7
 EMG,Forearm muscle activity,26
 Respiration,Respiratory measures,29
-Eye Tracking,"Gaze, pupil and eye-movement measures",51
+Eye Tracking,40 ocular measures and 11 head-pose measures,51
 Forearm Accel.,Forearm acceleration,105
 Torso Accel.,Torso acceleration,103
 Head Movement,Head-motion measures,26
